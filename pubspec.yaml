@@ -1,0 +1,100 @@
+name: portfolio_web
+description: "Personal portfolio website (Flutter Web, static data)."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  provider: ^6.1.6
+  go_router: ^17.5.0
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^6.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/data/
+    - assets/images/profile/
+    - assets/images/ebooks/
+    - assets/images/certificates/
+    - assets/images/projects/bakesbangpol-lapor/
+    - assets/images/projects/dishub-ependapatan/
+    - assets/images/projects/dishub-esurat/
+    - assets/images/projects/dishub-pad-terminal/
+    - assets/images/projects/dishub-parkir-retribusi/
+    - assets/images/projects/dlh-perantingan/
+    - assets/images/projects/e-office-ksi/
+    - assets/images/projects/ess-energeek/
+    - assets/images/projects/fashion-mnist/
+    - assets/images/projects/food-vision/
+    - assets/images/projects/healthy-hub/
+    - assets/images/projects/imeco/
+    - assets/images/projects/inventory-pematusan/
+    - assets/images/projects/ksi-ess/
+    - assets/images/projects/maintenance-kendaraan-dinas/
+    - assets/images/projects/posko-peralatan-maintenance/
+    - assets/images/projects/prediksi-asuransi/
+    - assets/images/projects/prediksi-gaji/
+    - assets/images/projects/prediksi-keuntungan/
+    - assets/images/projects/rindu/
+    - assets/images/projects/samid-drainase/
+    - assets/images/projects/sarpras/
+    - assets/images/projects/sigap-jalan/
+    - assets/images/projects/usulan-jalan-si-dilan/
+    - assets/images/projects/wms-2ce-customer/
+    - assets/images/projects/wms-2ce-driver/
+    - assets/images/projects/wms-alat-berat/
+    - assets/images/projects/wms-manajemen-asset/
+    - assets/images/projects/wms-pi/
+
+  fonts:
+    - family: SpaceGrotesk
+      fonts:
+        - asset: assets/fonts/SpaceGrotesk.ttf
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter.ttf

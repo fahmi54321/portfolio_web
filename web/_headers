@@ -1,0 +1,11 @@
+# Dipakai Cloudflare Pages / Netlify (disalin otomatis ke build/web).
+/index.html
+  Cache-Control: no-cache
+/flutter_service_worker.js
+  Cache-Control: no-cache
+/version.json
+  Cache-Control: no-cache
+/assets/*
+  Cache-Control: public, max-age=86400
+/canvaskit/*
+  Cache-Control: public, max-age=31536000, immutable

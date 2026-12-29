@@ -1,0 +1,132 @@
+{
+  "intro": "Sebagai Mobile Developer, saya terus memperbarui kompetensi lewat kursus Flutter, Android/Kotlin, dan Machine Learning.",
+  "folder": {
+    "label": "Semua sertifikat (Google Drive)",
+    "url": "https://drive.google.com/file/d/1eDjIxD_CjBjkVr6ccb3ew4jkQyXAsQDJ/view"
+  },
+  "groups": [
+    {
+      "name": "Flutter",
+      "items": [
+        {
+          "title": "Flutter & Dart – The Complete Guide [2025 Edition]",
+          "issuer": "Udemy",
+          "group": "Flutter",
+          "image": null,
+          "url": null,
+          "featured": true
+        },
+        {
+          "title": "Flutter Provider Essential Course",
+          "issuer": "Udemy",
+          "group": "Flutter",
+          "image": "assets/images/certificates/flutter-provider.jpg",
+          "url": null
+        },
+        {
+          "title": "Flutter Bloc Essential Course",
+          "issuer": "Udemy",
+          "group": "Flutter",
+          "image": null,
+          "url": null,
+          "featured": true
+        },
+        {
+          "title": "Flutter SQLite Project",
+          "issuer": "Udemy",
+          "group": "Flutter",
+          "image": "assets/images/certificates/flutter-sqlite.jpg",
+          "url": null
+        },
+        {
+          "title": "Flutter Testing: Unit, Widget & Integration",
+          "issuer": "Udemy",
+          "group": "Flutter",
+          "image": "assets/images/certificates/flutter-testing.jpg",
+          "url": null,
+          "featured": true
+        },
+        {
+          "title": "Flutter Animations: From Zero to Hero",
+          "issuer": "Udemy",
+          "group": "Flutter",
+          "image": "assets/images/certificates/flutter-animations.jpg",
+          "url": null
+        },
+        {
+          "title": "Build UBER Clone with Flutter & Firebase",
+          "issuer": "Udemy",
+          "group": "Flutter",
+          "image": "assets/images/certificates/uber-clone.jpg",
+          "url": null
+        },
+        {
+          "title": "Flutter & Firebase Chat App",
+          "issuer": "Udemy",
+          "group": "Flutter",
+          "image": "assets/images/certificates/firebase-chat.jpg",
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Android dan Kotlin",
+      "items": [
+        {
+          "title": "Mastering Android App Development with Kotlin [XML + Compose]",
+          "issuer": "Udemy",
+          "group": "Android",
+          "image": "assets/images/certificates/android-kotlin-mastering.jpg",
+          "url": null,
+          "featured": true
+        },
+        {
+          "title": "The Complete Jetpack Compose Developer Course",
+          "issuer": "Udemy",
+          "group": "Android",
+          "image": "assets/images/certificates/jetpack-compose-complete.jpg",
+          "url": null
+        },
+        {
+          "title": "Jetpack Compose Crash Course for Android with Kotlin",
+          "issuer": "Udemy",
+          "group": "Android",
+          "image": "assets/images/certificates/jetpack-compose-crash.jpg",
+          "url": null
+        },
+        {
+          "title": "Dependency Injection in Android with Dagger 2 and Hilt",
+          "issuer": "Udemy",
+          "group": "Android",
+          "image": null,
+          "url": null,
+          "featured": true
+        },
+        {
+          "title": "Android Firebase Masterclass",
+          "issuer": "Udemy",
+          "group": "Android",
+          "image": "assets/images/certificates/android-firebase.jpg",
+          "url": null,
+          "featured": true
+        }
+      ]
+    },
+    {
+      "name": "Machine Learning dan Deep Learning",
+      "items": [
+        {
+          "title": "TensorFlow 2: Deep Learning & Artificial Intelligence [2025]",
+          "issuer": "Udemy",
+          "group": "ML",
+          "image": "assets/images/certificates/tensorflow2.jpg",
+          "url": null
+        }
+      ]
+    }
+  ],
+  "todo": [
+    "Thumbnail tersedia untuk 11 sertifikat. Flutter & Dart Complete Guide, Flutter Bloc Essential, dan Dagger 2 & Hilt tidak punya gambar sendiri (di PDF lama, gambar sertifikat lain terduplikat pada kartu ini). Tambahkan screenshot sertifikat asli.",
+    "Tautan verifikasi per sertifikat belum ada (field 'url')."
+  ]
+}

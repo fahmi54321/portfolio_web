@@ -1,0 +1,134 @@
+{
+  "tiers": [
+    {
+      "id": "core",
+      "title": "Utama",
+      "caption": "Dipakai di pekerjaan sehari-hari",
+      "groups": [
+        {
+          "name": "Mobile",
+          "items": [
+            "Flutter",
+            "Dart",
+            "Kotlin",
+            "Java",
+            "Android SDK (UI XML)"
+          ]
+        },
+        {
+          "name": "Arsitektur",
+          "items": [
+            "Clean Architecture",
+            "MVP",
+            "MVC",
+            "Struktur modular"
+          ]
+        },
+        {
+          "name": "State Management",
+          "items": [
+            "Provider",
+            "GetX",
+            "BLoC"
+          ]
+        },
+        {
+          "name": "Networking",
+          "items": [
+            "REST API",
+            "Dio",
+            "Retrofit",
+            "HTTP interceptor",
+            "Refresh token",
+            "Push notification"
+          ]
+        },
+        {
+          "name": "Firebase & Monitoring",
+          "items": [
+            "Crashlytics",
+            "Analytics",
+            "BigQuery",
+            "Enkripsi penyimpanan lokal"
+          ]
+        },
+        {
+          "name": "Build & Rilis",
+          "items": [
+            "Gradle",
+            "Upgrade Flutter / Android SDK",
+            "Google Play",
+            "App Store",
+            "APK / TestFlight"
+          ]
+        },
+        {
+          "name": "Tools",
+          "items": [
+            "Git",
+            "Android Studio",
+            "VS Code"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "used",
+      "title": "Pernah digunakan",
+      "caption": "Proyek tertentu, proyek pribadi, dan pembelajaran",
+      "groups": [
+        {
+          "name": "",
+          "items": [
+            "Riverpod",
+            "Flutter Web",
+            "SQLite",
+            "Hive",
+            "Jetpack Compose",
+            "Dagger / Hilt",
+            "Unit & Widget Testing",
+            "Python",
+            "Flask",
+            "TensorFlow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic",
+      "title": "Dasar / sedang dipelajari",
+      "caption": "Pengetahuan dasar atau pengalaman terbatas",
+      "groups": [
+        {
+          "name": "",
+          "items": [
+            "Swift",
+            "React",
+            "PyTorch",
+            "Redux",
+            "MobX"
+          ]
+        }
+      ]
+    }
+  ],
+  "marquee": [
+    "Flutter",
+    "Dart",
+    "Kotlin",
+    "Java",
+    "Clean Architecture",
+    "Provider",
+    "GetX",
+    "BLoC",
+    "Retrofit",
+    "Dio",
+    "Firebase",
+    "REST API",
+    "MVP"
+  ],
+  "todo": [
+    "Chip MVVM, Anaconda, Spyder, Jupyter dari portofolio lama tidak dimasukkan karena tidak ada di CV. Tambahkan jika memang ingin ditampilkan.",
+    "Soft skills lama dihapus karena tanpa bukti konkret."
+  ]
+}

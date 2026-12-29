@@ -1,0 +1,67 @@
+{
+  "company": "Energeek",
+  "context": "Tim mobile 2 developer (bersama Senior Mobile Developer); penanggung jawab proyek (repository, branch, pembagian tugas, publikasi); koordinasi progres dan kendala dengan Project Manager.",
+  "positions": [
+    {
+      "role": "Middle Mobile Programmer",
+      "period": "Sep 2025 – Sekarang",
+      "kind": "role",
+      "current": true,
+      "subtitle": "",
+      "bullets": [
+        "Membangun 4 aplikasi baru dengan Clean Architecture sejak awal (2026): DWP Berdaya ESS, Dishub Parkir, Posko Inventori Bojonegoro, dan E-Nusantara.",
+        "Menerapkan HTTP interceptor, Firebase Crashlytics, BigQuery, dan enkripsi penyimpanan lokal pada keempat aplikasi tersebut.",
+        "Memigrasikan ESS Energeek ke Clean Architecture (2026): mengubah struktur seluruh aplikasi, yang sebelumnya memakai Provider, menjadi tiga layer: Data, Domain, dan Presentation.",
+        "Berkontribusi pada Surabaya Tax (Clean Architecture + BLoC, tim 4 orang) sebagai penanggung jawab modul Pajak ABT.",
+        "Penanggung jawab proyek: E-Office KSI (penuh; terlibat terbatas selama penempatan Bea Cukai), DWP Berdaya dan Sarpras Fase 3 (dibantu rekan tim), serta KSI ESS, Sigap Jalan, Posko, dan Inventory Pematusan (kembali sejak awal 2026).",
+        "Memelihara aplikasi production: KSI ESS (absensi dengan deteksi wajah, approval berjenjang) dan E-Office KSI (refresh token, OTP); memperbarui keduanya sesuai persyaratan Google Play (Jul 2026).",
+        "Memelihara aplikasi Android Kotlin (MVP, UI XML, Retrofit): Dishub PAD Terminal dan Inventory Pematusan."
+      ]
+    },
+    {
+      "role": "Middle Mobile Programmer (Penempatan Bea Cukai)",
+      "period": "Sep 2025 – Des 2025",
+      "kind": "placement",
+      "current": false,
+      "subtitle": "Energeek, ditempatkan di Direktorat Jenderal Bea dan Cukai | Android native (Java): MyCesia dan Mobile BeaCukai",
+      "bullets": [
+        "Mengembangkan fitur baru dan memperbaiki bug pada MyCesia dan Mobile BeaCukai.",
+        "Merefaktor fitur yang menjadi tanggung jawab saya ke Clean Architecture (Data, Domain, Presentation) dengan struktur modular (bukan seluruh aplikasi)."
+      ]
+    },
+    {
+      "role": "Junior Mobile Programmer",
+      "period": "Jan 2022 – Agu 2025",
+      "kind": "role",
+      "current": false,
+      "subtitle": "",
+      "bullets": [
+        "Mengerjakan fitur pada proyek tim (Imeco, Dishub eSurat, Healthy Hub), lalu membangun aplikasi secara mandiri, antara lain WMS Manajemen Asset (3 role, Jul – Okt 2024) dan Maintenance Kendaraan Dinas (Flutter Web).",
+        "Memegang tanggung jawab proyek: WMS Alat Berat (2024, dibantu satu rekan tim) dan Sarpras Fase 2 (Des 2024 – Jan 2025: koordinasi, pembagian tugas, review kode). Juga memelihara KSI ESS, Posko, dan Inventory Pematusan sejak 2022 dan Sigap Jalan sejak Mar 2025, sebagai penanggung jawab sebelum penempatan Bea Cukai.",
+        "Memigrasikan E-Office KSI dari Kotlin native ke Flutter (Mei – Jun 2025): mengerjakan hampir seluruh fitur inti, termasuk SSO dan push notification. Setelah itu menjadi penanggung jawab penuh aplikasi tersebut.",
+        "Anggota tim WMS Pupuk Indonesia (integrasi APG GI/GR, modul IQC, persiapan go-live)."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "D3 Manajemen Informatika",
+      "school": "Politeknik Negeri Padang",
+      "period": "Jan 2018 – Okt 2021",
+      "todo": [
+        "Tanggal pendidikan belum dikonfirmasi."
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "name": "Indonesia",
+      "level": "Penutur asli"
+    },
+    {
+      "name": "Inggris",
+      "level": "Dasar (membaca, menulis, menyimak); berbicara terbatas"
+    }
+  ],
+  "publication": "Penulis dan penerbit mandiri 26 bagian e-book teknis (Flutter Clean Architecture, Dependency Injection, Jetpack Compose, Unit Testing & TDD, Machine Learning, TensorFlow dengan Flutter)."
+}

@@ -1,0 +1,83 @@
+{
+  "name": "Fahmi Abdul Aziz",
+  "title": "Mobile Developer",
+  "headline": "Flutter & Android (Kotlin/Java)",
+  "roles": [
+    "Flutter Developer",
+    "Android Developer (Kotlin/Java)",
+    "Clean Architecture Enthusiast"
+  ],
+  "photo": "assets/images/profile/foto.jpg",
+  "tagline": "Membangun aplikasi mobile untuk BUMN dan instansi pemerintah, dari fitur pertama sampai production support.",
+  "about": [
+    "Mobile Developer dengan pengalaman profesional hampir 5 tahun dalam mengembangkan dan memelihara aplikasi Flutter dan Android native (Kotlin/Java) untuk BUMN dan instansi pemerintah: Krakatau Steel, Pupuk Indonesia, Petrokimia Gresik, PGN, Pemkot Surabaya, Pemkab Malang, dan Ditjen Bea dan Cukai.",
+    "Berpengalaman membangun aplikasi baru dengan Clean Architecture, memodernisasi aplikasi lama (migrasi platform dan arsitektur), serta menjalankan maintenance dan production support sebagai penanggung jawab proyek."
+  ],
+  "careerStart": "2022-01",
+  "whatIDo": [
+    {
+      "icon": "phone_iphone",
+      "title": "Mobile Development (Flutter)",
+      "text": "Membangun aplikasi mobile lintas platform dengan Flutter untuk BUMN dan instansi pemerintah, termasuk aplikasi yang terbit di Google Play dan App Store."
+    },
+    {
+      "icon": "android",
+      "title": "Android Native (Kotlin dan Java)",
+      "text": "Mengembangkan dan memelihara aplikasi Android native Kotlin (MVP, UI XML, Retrofit) dan Java (penempatan Bea Cukai)."
+    },
+    {
+      "icon": "account_tree",
+      "title": "Arsitektur dan Maintenance",
+      "text": "Membangun aplikasi baru dengan Clean Architecture, memigrasikan aplikasi lama, serta menjalankan maintenance dan production support."
+    }
+  ],
+  "learning": "Machine Learning dan Deep Learning (Python, TensorFlow), ditunjukkan lewat proyek pribadi dan e-book.",
+  "contacts": [
+    {
+      "label": "Email",
+      "icon": "mail",
+      "value": "fahmiabdulaziz44@gmail.com",
+      "url": "mailto:fahmiabdulaziz44@gmail.com"
+    },
+    {
+      "label": "WhatsApp",
+      "icon": "chat",
+      "value": "+62 857-6348-7362",
+      "url": "https://wa.me/6285763487362"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "business_center",
+      "value": "fahmi-abdul-aziz",
+      "url": "https://linkedin.com/in/fahmi-abdul-aziz-9813b0185"
+    },
+    {
+      "label": "GitHub",
+      "icon": "code",
+      "value": "fahmi54321",
+      "url": "https://github.com/fahmi54321"
+    },
+    {
+      "label": "E-book (Lynk)",
+      "icon": "menu_book",
+      "value": "lynk.id/fahmiabdulaziz",
+      "url": "https://lynk.id/fahmiabdulaziz"
+    }
+  ],
+  "cvLinks": [
+    {
+      "label": "CV (Indonesia)",
+      "type": "cv",
+      "url": "https://drive.google.com/file/d/1eDjIxD_CjBjkVr6ccb3ew4jkQyXAsQDJ/view"
+    },
+    {
+      "label": "CV (English)",
+      "type": "cv",
+      "url": "https://drive.google.com/file/d/1xPZD7OqYQ6P3TX9uKPMOLH4F3MUpsHPo/view"
+    }
+  ],
+  "todo": [
+    "Tautan CV (Drive) diambil dari CV final; pastikan akses file sudah publik sebelum situs dibagikan.",
+    "Foto memakai seragam Energeek (logo terlihat). Pertimbangkan foto berbaju polos untuk melamar ke perusahaan lain."
+  ]
+}
