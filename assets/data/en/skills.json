@@ -1,0 +1,137 @@
+{
+  "tiers": [
+    {
+      "id": "core",
+      "title": "Core",
+      "caption": "Used in day-to-day work",
+      "groups": [
+        {
+          "name": "Mobile",
+          "items": [
+            "Flutter",
+            "Dart",
+            "Kotlin",
+            "Java",
+            "Android SDK (XML UI)"
+          ]
+        },
+        {
+          "name": "Architecture",
+          "items": [
+            "Clean Architecture",
+            "MVP",
+            "MVC",
+            "Modular structure"
+          ]
+        },
+        {
+          "name": "State Management",
+          "items": [
+            "Provider",
+            "GetX",
+            "BLoC"
+          ]
+        },
+        {
+          "name": "Networking",
+          "items": [
+            "REST API",
+            "Dio",
+            "Retrofit",
+            "HTTP interceptor",
+            "Refresh token",
+            "Push notification"
+          ]
+        },
+        {
+          "name": "Firebase & Monitoring",
+          "items": [
+            "Crashlytics",
+            "Analytics",
+            "BigQuery",
+            "Encrypted local storage"
+          ]
+        },
+        {
+          "name": "Build & Release",
+          "items": [
+            "Gradle",
+            "Flutter / Android SDK upgrades",
+            "Google Play",
+            "App Store",
+            "APK / TestFlight"
+          ]
+        },
+        {
+          "name": "Tools",
+          "items": [
+            "Git",
+            "Android Studio",
+            "VS Code"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "used",
+      "title": "Have used",
+      "caption": "Specific projects, personal projects, and learning",
+      "groups": [
+        {
+          "name": "",
+          "items": [
+            "Riverpod",
+            "Flutter Web",
+            "SQLite",
+            "Hive",
+            "Jetpack Compose",
+            "Dagger / Hilt",
+            "Unit & Widget Testing",
+            "Python",
+            "Flask",
+            "TensorFlow",
+            "MVVM",
+            "Anaconda",
+            "Spyder",
+            "Jupyter Notebook"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic",
+      "title": "Basic / currently learning",
+      "caption": "Basic knowledge or limited experience",
+      "groups": [
+        {
+          "name": "",
+          "items": [
+            "Swift",
+            "React",
+            "PyTorch",
+            "Redux",
+            "MobX"
+          ]
+        }
+      ]
+    }
+  ],
+  "marquee": [
+    "Flutter",
+    "Dart",
+    "Kotlin",
+    "Java",
+    "Clean Architecture",
+    "Provider",
+    "GetX",
+    "BLoC",
+    "Retrofit",
+    "Dio",
+    "Firebase",
+    "REST API",
+    "MVP"
+  ],
+  "todo": [
+    "The old soft skills were removed because they had no concrete evidence."
+  ]
+}

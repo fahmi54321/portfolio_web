@@ -1,0 +1,1279 @@
+[
+  {
+    "id": "e-office-ksi",
+    "tier": "featured",
+    "name": "E-Office KSI",
+    "client": "Krakatau Steel",
+    "platform": "Flutter",
+    "period": "Konversi: 1 Mei – 5 Jun 2025 | Maintenance dan pengembangan lanjutan: 2026",
+    "roleType": "pj",
+    "role": "Penanggung jawab proyek (tim mobile 2 orang)",
+    "summary": "Aplikasi mobile resmi Krakatau Steel untuk mendukung proses administrasi surat-menyurat internal perusahaan. Dikonversi dari Android native (Kotlin) ke Flutter pada 2025.",
+    "contributions": [
+      "Fase konversi (2025): mengerjakan hampir seluruh fitur inti, termasuk login manual dan SSO, dashboard, notifikasi dan push notification, daftar dan detail surat masuk/keluar, timeline, arsip, approval–rollback–koreksi berkas, upload resume, dan disposisi.",
+      "Fase maintenance (2026): pembatasan pemuatan data 3 bulan, input Notes pada approval, edit resume, tujuan penerima surat, pembaruan target API/Android SDK/Flutter/Gradle untuk Google Play (22 Jul), refresh token (30 Sep – 2 Okt), perbaikan download file di Android 17+ (24 Nov), dan OTP approval surat keluar (19 Des).",
+      "Menjadi penanggung jawab penuh setelah konversi; keterlibatan terbatas selama penempatan Bea Cukai (Sep – Des 2025)."
+    ],
+    "features": [
+      "Persetujuan dan penolakan surat",
+      "Rollback dokumen",
+      "Pengelolaan surat masuk/keluar",
+      "Unduh dokumen"
+    ],
+    "flutter": "3.32.6",
+    "state": "Provider dan GetX",
+    "architecture": "",
+    "tags": [
+      "Flutter",
+      "Provider",
+      "GetX",
+      "SSO",
+      "Push Notification",
+      "Refresh Token"
+    ],
+    "images": [
+      "assets/images/projects/e-office-ksi/1.jpg",
+      "assets/images/projects/e-office-ksi/2.jpg"
+    ],
+    "links": [
+      {
+        "label": "Google Play",
+        "type": "playstore",
+        "url": "https://play.google.com/store/apps/details?id=id.co.energeek.ksesurat"
+      },
+      {
+        "label": "App Store",
+        "type": "appstore",
+        "url": "https://apps.apple.com/us/app/ksi-eoffice/id1574142554"
+      }
+    ],
+    "todo": [
+      "Detail fase konversi (hampir seluruh fitur inti) berasal dari keterangan Anda, belum tertulis di Projek Saya Di Energeek.docx."
+    ],
+    "placeholders": 0,
+    "aspect": 0.498
+  },
+  {
+    "id": "ksi-ess",
+    "tier": "featured",
+    "name": "KSI ESS",
+    "client": "Krakatau Steel",
+    "platform": "Flutter",
+    "period": "Sejak 8 Jun 2022 | Pekerjaan terdokumentasi: 2026 (8 periode)",
+    "roleType": "pj",
+    "role": "Penanggung jawab proyek (tim mobile 2 orang)",
+    "summary": "Aplikasi mobile resmi Krakatau Steel untuk mendukung proses presensi dan perizinan internal perusahaan.",
+    "contributions": [
+      "Absensi luar lokasi (hanya Rabu) dengan deteksi wajah pada selfie, approval berjenjang Atasan ke HC Manager, subjenis izin, dan edit pengajuan izin (Mei – Jul 2026).",
+      "Pembaruan target API, Android SDK, Flutter, dan Gradle sesuai kebijakan Google Play (31 Jul 2026).",
+      "Penyesuaian tampilan tablet/iPad (Okt – Nov 2026) dan integrasi pengaturan jenis absensi Shift/Non-Shift dari web ke mobile (Des 2026).",
+      "Periode tanggung jawab: sebelum Sep 2025 dan sejak awal 2026; Sep – Des 2025 dilimpahkan ke rekan tim selama penempatan Bea Cukai."
+    ],
+    "features": [
+      "Absensi",
+      "Pengajuan, persetujuan, dan penolakan izin",
+      "Rekap gaji",
+      "Unduh dokumen"
+    ],
+    "flutter": "3.32.6",
+    "state": "Provider dan GetX",
+    "tags": [
+      "Flutter",
+      "Provider",
+      "GetX",
+      "Face Detection",
+      "Google Play"
+    ],
+    "images": [
+      "assets/images/projects/ksi-ess/1.jpg",
+      "assets/images/projects/ksi-ess/2.jpg"
+    ],
+    "links": [
+      {
+        "label": "Google Play",
+        "type": "playstore",
+        "url": "https://play.google.com/store/apps/details?id=id.ptksi.ess"
+      },
+      {
+        "label": "App Store",
+        "type": "appstore",
+        "url": "https://apps.apple.com/us/app/ksi-ess/id6444700047"
+      }
+    ],
+    "todo": [
+      "Pembagian periode tanggung jawab (sebelum Sep 2025 / sejak awal 2026) berasal dari keterangan Anda."
+    ],
+    "placeholders": 0,
+    "aspect": 0.504
+  },
+  {
+    "id": "dwp-berdaya-ess",
+    "tier": "featured",
+    "name": "DWP Berdaya ESS",
+    "client": "Dharma Wanita Persatuan Surabaya",
+    "platform": "Flutter",
+    "period": "20 Apr – 9 Mei 2026",
+    "roleType": "pj",
+    "role": "Penanggung jawab proyek (tim mobile 2 orang)",
+    "summary": "Aplikasi mobile resmi Dharma Wanita Persatuan Surabaya untuk mendukung proses presensi dan perizinan internal.",
+    "contributions": [
+      "Membangun aplikasi sejak awal dengan Clean Architecture; terbit di Google Play dan App Store.",
+      "Menerapkan HTTP interceptor, Firebase Crashlytics, BigQuery, dan enkripsi penyimpanan lokal."
+    ],
+    "features": [
+      "Absensi",
+      "Pengajuan, persetujuan, dan penolakan izin",
+      "Rekap gaji",
+      "Unduh dokumen"
+    ],
+    "flutter": "3.41.6",
+    "state": "Provider dan GetX",
+    "architecture": "Clean Architecture",
+    "tags": [
+      "Flutter",
+      "Clean Architecture",
+      "Provider",
+      "GetX",
+      "Crashlytics",
+      "BigQuery"
+    ],
+    "placeholders": 0,
+    "links": [
+      {
+        "label": "Google Play",
+        "type": "playstore",
+        "url": "https://play.google.com/store/apps/details?id=com.energeek.dwpBerdayaEss"
+      },
+      {
+        "label": "App Store",
+        "type": "appstore",
+        "url": "https://apps.apple.com/id/app/dwp-berdaya-ess/id6763682987"
+      }
+    ],
+    "todo": [
+      "Interceptor, Crashlytics, BigQuery, enkripsi berasal dari keterangan Anda."
+    ],
+    "images": [
+      "assets/images/projects/dwp-berdaya-ess/1.png",
+      "assets/images/projects/dwp-berdaya-ess/2.png",
+      "assets/images/projects/dwp-berdaya-ess/3.png"
+    ],
+    "aspect": 0.449
+  },
+  {
+    "id": "dishub-parkir",
+    "tier": "featured",
+    "name": "Dishub Parkir",
+    "client": "Dinas Perhubungan Kota Surabaya",
+    "platform": "Flutter",
+    "period": "11 Sep – 25 Nov 2026",
+    "roleType": "mandiri",
+    "role": "Pengembang mandiri (tim mobile 1 orang)",
+    "summary": "Aplikasi manajemen voucher parkir dengan tiga role pengguna: Katar, Jukir, dan Pengawas. Berbeda dari Dishub Parkir lama untuk pencatatan retribusi.",
+    "contributions": [
+      "Membangun seluruh fitur aplikasi dengan Clean Architecture; terbit di Google Play.",
+      "Menerapkan HTTP interceptor, Firebase Crashlytics, BigQuery, dan enkripsi penyimpanan lokal."
+    ],
+    "features": [
+      "Katar: scan voucher, laporan harian, laporan hambatan",
+      "Jukir: scan voucher",
+      "Pengawas: tindak lanjut kendala"
+    ],
+    "flutter": "3.41.6",
+    "state": "Provider dan GetX",
+    "architecture": "Clean Architecture",
+    "tags": [
+      "Flutter",
+      "Clean Architecture",
+      "QR Scan",
+      "Crashlytics"
+    ],
+    "placeholders": 0,
+    "links": [
+      {
+        "label": "Google Play",
+        "type": "playstore",
+        "url": "https://play.google.com/store/apps/details?id=id.go.surabaya.parkirin"
+      }
+    ],
+    "todo": [
+      "Nama klien 'Dishub Surabaya' pada dokumen; pastikan nama resmi yang ingin ditampilkan."
+    ],
+    "images": [
+      "assets/images/projects/dishub-parkir/1.png",
+      "assets/images/projects/dishub-parkir/2.png",
+      "assets/images/projects/dishub-parkir/3.png"
+    ],
+    "aspect": 0.449
+  },
+  {
+    "id": "e-nusantara",
+    "tier": "featured",
+    "name": "E-Nusantara",
+    "client": "Dinas Koperasi Pemerintah Kabupaten Malang",
+    "platform": "Flutter",
+    "period": "9 Nov – 3 Des 2026",
+    "roleType": "mandiri",
+    "role": "Full Mobile Developer untuk role ASN",
+    "summary": "Aplikasi e-commerce ASN dan UMKM milik Dinas Koperasi Pemerintah Kabupaten Malang, digunakan untuk transaksi pembelian produk oleh ASN.",
+    "contributions": [
+      "Mengembangkan aplikasi secara penuh untuk role ASN dengan Clean Architecture.",
+      "Mengimplementasikan pembayaran QRIS dan dua metode penerimaan barang: diantar atau dijemput.",
+      "Menerapkan HTTP interceptor, Firebase Crashlytics, BigQuery, dan enkripsi penyimpanan lokal."
+    ],
+    "features": [
+      "Pembelian produk oleh ASN",
+      "Pembayaran QRIS",
+      "Pengiriman: diantar atau dijemput"
+    ],
+    "flutter": "3.41.6",
+    "state": "Provider dan GetX",
+    "architecture": "Clean Architecture",
+    "tags": [
+      "Flutter",
+      "Clean Architecture",
+      "QRIS",
+      "E-commerce"
+    ],
+    "placeholders": 0,
+    "todo": [
+      "Tautan store belum ada. Tambahkan di 'links' jika sudah terbit."
+    ],
+    "images": [
+      "assets/images/projects/e-nusantara/1.png",
+      "assets/images/projects/e-nusantara/2.png",
+      "assets/images/projects/e-nusantara/3.png"
+    ],
+    "links": [],
+    "aspect": 0.449
+  },
+  {
+    "id": "surabaya-tax",
+    "tier": "featured",
+    "name": "Surabaya Tax",
+    "client": "Badan Pendapatan Daerah (Bapenda) Surabaya",
+    "platform": "Flutter",
+    "period": "20 Jul – 21 Des 2026 (fase 1)",
+    "roleType": "anggota",
+    "role": "Anggota tim mobile (4 orang); penanggung jawab modul Pajak ABT",
+    "summary": "Aplikasi mobile perpajakan Bapenda Surabaya.",
+    "contributions": [
+      "Jul – Sep 2026: UI slicing Pajak Reklame dan Pajak Hotel; UI slicing dan integrasi API pada modul Pajak ABT.",
+      "Des 2026: UI slicing Dashboard Pajak, Daftar, Objek Pajak, Riwayat Pembayaran, Appointment, Setoran Pajak, Penutupan OP, dan Pelaporan.",
+      "Modul Pajak ABT: List Nama Objek, List Objek Pajak, dan Detail Objek Pajak, dengan BLoC pada layer Presentation."
+    ],
+    "features": [
+      "Modul perpajakan: Reklame, Hotel, ABT, Dashboard, Objek Pajak, Riwayat Pembayaran, Appointment, Setoran, Penutupan OP, Pelaporan"
+    ],
+    "flutter": "3.41.6",
+    "state": "BLoC dan GetX",
+    "architecture": "Clean Architecture",
+    "tags": [
+      "Flutter",
+      "Clean Architecture",
+      "BLoC",
+      "GetX"
+    ],
+    "placeholders": 0,
+    "todo": [
+      "Peran penanggung jawab modul Pajak ABT berasal dari keterangan Anda; sesuaikan status fase lanjutan sebelum dipublikasikan."
+    ],
+    "images": [
+      "assets/images/projects/surabaya-tax/1.png",
+      "assets/images/projects/surabaya-tax/2.png",
+      "assets/images/projects/surabaya-tax/3.png"
+    ],
+    "links": [],
+    "aspect": 0.449
+  },
+  {
+    "id": "ess-energeek",
+    "tier": "featured",
+    "name": "ESS Energeek",
+    "client": "Energeek (aplikasi internal)",
+    "platform": "Flutter",
+    "period": "Sejak Jan 2023 | Migrasi arsitektur: awal 2026",
+    "roleType": "anggota",
+    "role": "Anggota tim mobile (2 orang), mengikuti arahan Senior Mobile Developer",
+    "summary": "Aplikasi mobile resmi Energeek untuk mendukung proses presensi dan perizinan internal perusahaan.",
+    "contributions": [
+      "Memigrasikan aplikasi secara menyeluruh ke Clean Architecture (Data, Domain, Presentation) dari struktur sebelumnya yang memakai Provider (2026)."
+    ],
+    "features": [
+      "Absensi",
+      "Pengajuan, persetujuan, dan penolakan izin",
+      "Rekap gaji",
+      "Unduh dokumen"
+    ],
+    "flutter": "3.32.6",
+    "state": "Provider dan GetX",
+    "architecture": "Clean Architecture (hasil migrasi)",
+    "tags": [
+      "Flutter",
+      "Clean Architecture",
+      "Migrasi",
+      "Provider",
+      "GetX"
+    ],
+    "images": [
+      "assets/images/projects/ess-energeek/1.jpg",
+      "assets/images/projects/ess-energeek/2.jpg"
+    ],
+    "links": [
+      {
+        "label": "Google Play",
+        "type": "playstore",
+        "url": "https://play.google.com/store/apps/details?id=co.id.energeek.krakatau.ess"
+      },
+      {
+        "label": "App Store",
+        "type": "appstore",
+        "url": "https://apps.apple.com/us/app/energeek-ess/id1601008215"
+      }
+    ],
+    "todo": [
+      "Tanggal, tim, dan migrasi berasal dari keterangan Anda; belum ada di dokumen sumber (dokumen masih menulis Provider+GetX)."
+    ],
+    "placeholders": 0,
+    "aspect": 0.513
+  },
+  {
+    "id": "wms-manajemen-asset",
+    "tier": "featured",
+    "name": "WMS Manajemen Asset",
+    "client": "Petrokimia Gresik",
+    "platform": "Flutter",
+    "period": "Jul – Okt 2024",
+    "roleType": "mandiri",
+    "role": "Full Mobile Developer (tim mobile 1 orang)",
+    "summary": "Aplikasi manajemen aset gudang: pengadaan, peminjaman, pengambilan, pengembalian, hingga pengelolaan stok aset, dengan tiga role pengguna.",
+    "contributions": [
+      "Mengembangkan seluruh fitur aplikasi mobile secara mandiri untuk tiga role: Pusat Gudang, AVP, dan Seksi Gudang.",
+      "Menangani maintenance selama proyek dan proses persiapan hingga publikasi aplikasi."
+    ],
+    "features": [
+      "Pusat Gudang: kalender pengembalian, approval pengadaan / pengambilan / pengembalian / peminjaman, stock opname, stock adjustment, stock aset",
+      "AVP: approval pengadaan, perbaikan aset, stock opname, stock aset",
+      "Seksi Gudang: pengajuan pengadaan / pengambilan / pengembalian / peminjaman, stock opname, stock adjustment"
+    ],
+    "flutter": "3.3.5",
+    "state": "Provider dan GetX",
+    "tags": [
+      "Flutter",
+      "Provider",
+      "GetX",
+      "3 Role"
+    ],
+    "images": [
+      "assets/images/projects/wms-manajemen-asset/1.jpg",
+      "assets/images/projects/wms-manajemen-asset/2.jpg"
+    ],
+    "todo": [
+      "Periode di dokumen sumber masih tertulis 'Juli 2024 – Desember 2025'; situs memakai Jul – Okt 2024 sesuai koreksi Anda. Perbaiki dokumen sumber."
+    ],
+    "placeholders": 0,
+    "links": [],
+    "aspect": 1.325
+  },
+  {
+    "id": "dishub-pad-terminal",
+    "tier": "featured",
+    "name": "Dishub PAD Terminal",
+    "client": "Dinas Perhubungan Kota Surabaya",
+    "platform": "Android Native",
+    "period": "Maintenance sejak 25 Mar 2025 | Terdokumentasi sampai 23 Okt 2026",
+    "roleType": "anggota",
+    "role": "Pengembang dan pemelihara aplikasi Android native (Tim Android 1 orang)",
+    "summary": "Aplikasi monitoring pendapatan terminal. Contoh aplikasi Android native (Kotlin) pada daftar proyek unggulan.",
+    "contributions": [
+      "Perbaikan filter terminal pada grafik Dashboard dan validasi form pendapatan (2025).",
+      "Penyempurnaan approval SKR: cetak SKR, push notification detail pengajuan, validasi masa berlaku kios, bulk approval, dan informasi periode kios (Jan 2026).",
+      "Penambahan dan implementasi Firebase Analytics (23 Okt 2026)."
+    ],
+    "features": [
+      "Dashboard pendapatan terminal",
+      "Pengajuan dan approval SKR",
+      "Push notification",
+      "Role Kabid, Bendahara, Petugas Terminal"
+    ],
+    "architecture": "MVP (UI XML, Retrofit)",
+    "language": "Kotlin",
+    "tags": [
+      "Kotlin",
+      "MVP",
+      "XML",
+      "Retrofit",
+      "Firebase Analytics"
+    ],
+    "images": [
+      "assets/images/projects/dishub-pad-terminal/1.jpg",
+      "assets/images/projects/dishub-pad-terminal/2.jpg"
+    ],
+    "todo": [
+      "Dokumen mencatat 'Mulai Kontribusi Maintenance'; peran dari keterangan Anda. 'XML, Retrofit' juga dari keterangan Anda."
+    ],
+    "placeholders": 0,
+    "links": [],
+    "aspect": 0.45
+  },
+  {
+    "id": "sigap-jalan",
+    "tier": "other",
+    "name": "Sigap Jalan",
+    "client": "DSDABM",
+    "period": "Kontribusi sejak 19 Mar 2025 | Terdokumentasi Jan – Apr 2026",
+    "roleType": "pj",
+    "role": "Penanggung jawab proyek (tim 2 orang)",
+    "summary": "Aplikasi tindak lanjut usulan perbaikan jalan: permintaan, realisasi, dan persetujuan.",
+    "platform": "Flutter",
+    "contributions": [
+      "2026: dashboard role Monitoring, entry bypass penjadwalan, push notification informasi usulan, cetak PDF detail usulan, validasi foto realisasi."
+    ],
+    "todo": [
+      "Kartu 'Usulan Keluhan' di portofolio lama (Flutter 3.3.5) bukan Sigap Jalan; screenshot-nya berbeda sehingga tidak dipakai."
+    ],
+    "flutter": "3.27.3",
+    "state": "Provider dan GetX",
+    "tags": [
+      "Flutter",
+      "Provider",
+      "GetX"
+    ],
+    "images": [
+      "assets/images/projects/sigap-jalan/1.jpg",
+      "assets/images/projects/sigap-jalan/2.jpg"
+    ],
+    "placeholders": 0,
+    "links": [],
+    "features": [],
+    "aspect": 0.518
+  },
+  {
+    "id": "sarpras",
+    "tier": "other",
+    "name": "Sarpras (Bagian Umum)",
+    "client": "Bagian Umum",
+    "period": "Fase 1: 14–21 Des 2024 | Fase 2: 31 Des 2024 – 16 Jan 2025 | Fase 3: 12–16 Jan 2026",
+    "roleType": "pj",
+    "role": "Penanggung jawab proyek (Fase 2 dan 3)",
+    "summary": "Aplikasi RAB acara: survei, pengajuan, dan verifikasi kebutuhan sarana dan prasarana untuk role Vendor/Surveyor, Verifikator, dan Head Admin.",
+    "platform": "Flutter",
+    "contributions": [
+      "Fase 2: approval dan rollback; koordinasi, pembagian tugas, dan review kode.",
+      "2026: multi-vendor dan Harga SSH. Fase 3 dibantu rekan tim."
+    ],
+    "flutter": "3.27.0",
+    "state": "Provider dan GetX",
+    "tags": [
+      "Flutter",
+      "Provider",
+      "GetX"
+    ],
+    "images": [
+      "assets/images/projects/sarpras/1.jpg",
+      "assets/images/projects/sarpras/2.jpg"
+    ],
+    "placeholders": 0,
+    "links": [],
+    "todo": [],
+    "features": [],
+    "aspect": 0.491
+  },
+  {
+    "id": "wms-alat-berat",
+    "tier": "other",
+    "name": "WMS Alat Berat",
+    "client": "Petrokimia Gresik",
+    "period": "10 Jun – 12 Jul 2024",
+    "roleType": "pj",
+    "role": "Penanggung jawab proyek (tim 2 orang)",
+    "summary": "Manajemen alat berat: laporan, approval, dan eksekusi keluhan, dengan enam role: Pengawas, Pelapor, Pemeliharaan, Alber, Kabid PCS, dan Foreman.",
+    "platform": "Flutter",
+    "todo": [
+      "Rekan tim adalah Senior Mobile Developer yang mendukung di bawah arahan Anda (keterangan Anda)."
+    ],
+    "flutter": "3.19.6",
+    "state": "Provider dan GetX",
+    "tags": [
+      "Flutter",
+      "Provider",
+      "GetX"
+    ],
+    "images": [
+      "assets/images/projects/wms-alat-berat/1.jpg",
+      "assets/images/projects/wms-alat-berat/2.jpg"
+    ],
+    "placeholders": 0,
+    "links": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 0.521
+  },
+  {
+    "id": "wms-pi",
+    "tier": "other",
+    "name": "WMS PI",
+    "client": "Pupuk Indonesia",
+    "period": "Sejak 7 Nov 2024 | 12 periode sampai 17 Jun 2025",
+    "roleType": "anggota",
+    "role": "Anggota tim (2 orang)",
+    "summary": "Warehouse management system APGx: integrasi APG GI/GR, modul IQC (rencana sampling, report), scan, aktivitas, serta persiapan go-live dan deployment production.",
+    "platform": "Flutter",
+    "flutter": "3.10.6",
+    "state": "Provider dan GetX",
+    "tags": [
+      "Flutter",
+      "Provider",
+      "GetX"
+    ],
+    "images": [
+      "assets/images/projects/wms-pi/1.jpg",
+      "assets/images/projects/wms-pi/2.jpg"
+    ],
+    "placeholders": 0,
+    "links": [],
+    "todo": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 1.417
+  },
+  {
+    "id": "posko-peralatan-maintenance",
+    "tier": "other",
+    "name": "Posko Peralatan Maintenance (DSDABM)",
+    "client": "DSDABM",
+    "period": "Sejak 12 Mei 2022 | Terdokumentasi Mar – Nov 2026",
+    "roleType": "pj",
+    "role": "Penanggung jawab proyek (tim 2 orang)",
+    "summary": "Manajemen material, service, dan lokasi alat berat dan rumah pompa. 2026: redesign alur menjadi empat kategori (Kendaraan, Alat Berat, Peralatan, Rumah Pompa), request dan realisasi pakai habis / service / lokasi, serta code refactoring dan pembersihan dependency (16 Nov).",
+    "platform": "Flutter",
+    "flutter": "3.41.6",
+    "state": "Provider dan GetX",
+    "tags": [
+      "Flutter",
+      "Provider",
+      "GetX"
+    ],
+    "images": [
+      "assets/images/projects/posko-peralatan-maintenance/1.jpg",
+      "assets/images/projects/posko-peralatan-maintenance/2.jpg"
+    ],
+    "placeholders": 0,
+    "links": [],
+    "todo": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 0.506
+  },
+  {
+    "id": "posko-inventori",
+    "tier": "other",
+    "name": "Posko Inventori (DSDABM)",
+    "client": "DSDABM",
+    "period": "Sejak 12 Mei 2022 | Terdokumentasi Mar – Jun 2026",
+    "roleType": "pj",
+    "role": "Penanggung jawab proyek (tim 2 orang)",
+    "summary": "Pengelolaan kebutuhan gudang (request dan realisasi pakai habis), terintegrasi dengan Posko Peralatan Maintenance; redesign ke empat kategori aset (2026).",
+    "platform": "Flutter",
+    "placeholders": 0,
+    "flutter": "3.41.6",
+    "state": "Provider dan GetX",
+    "tags": [
+      "Flutter",
+      "Provider",
+      "GetX"
+    ],
+    "images": [
+      "assets/images/projects/posko-inventori/1.png"
+    ],
+    "links": [],
+    "todo": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 0.449
+  },
+  {
+    "id": "posko-bojonegoro",
+    "tier": "other",
+    "name": "Posko Peralatan Maintenance Bojonegoro",
+    "client": "Dinas PU Bina Marga dan Penataan Ruang Kab. Bojonegoro",
+    "period": "10 Jun – 7 Agu 2026",
+    "roleType": "anggota",
+    "role": "Pendukung bila diperlukan (tim 2 orang)",
+    "summary": "Manajemen material, service, dan lokasi alat berat dan rumah pompa (versi Bojonegoro).",
+    "platform": "Flutter",
+    "placeholders": 0,
+    "todo": [
+      "Kontribusi Anda minimal; pertimbangkan tidak menampilkan proyek ini."
+    ],
+    "flutter": "3.41.6",
+    "state": "Provider dan GetX",
+    "tags": [
+      "Flutter",
+      "Provider",
+      "GetX"
+    ],
+    "architecture": "Clean Architecture",
+    "images": [
+      "assets/images/projects/posko-bojonegoro/1.png"
+    ],
+    "links": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 0.449
+  },
+  {
+    "id": "posko-inventori-bojonegoro",
+    "tier": "other",
+    "name": "Posko Inventori Bojonegoro",
+    "client": "Dinas PU Bina Marga dan Penataan Ruang Kab. Bojonegoro",
+    "period": "10 Jun – 7 Agu 2026",
+    "roleType": "mandiri",
+    "role": "Pengembang mandiri (tim 1 orang)",
+    "summary": "Pengelolaan kebutuhan gudang (request dan realisasi pakai habis), terintegrasi dengan Posko Peralatan Maintenance Bojonegoro. Dibangun dengan Clean Architecture, HTTP interceptor, Crashlytics, BigQuery, dan enkripsi penyimpanan lokal.",
+    "platform": "Flutter",
+    "placeholders": 0,
+    "flutter": "3.41.6",
+    "state": "Provider dan GetX",
+    "tags": [
+      "Flutter",
+      "Provider",
+      "GetX"
+    ],
+    "architecture": "Clean Architecture",
+    "images": [
+      "assets/images/projects/posko-inventori-bojonegoro/1.png"
+    ],
+    "links": [],
+    "todo": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 0.449
+  },
+  {
+    "id": "inventory-pematusan",
+    "tier": "other",
+    "name": "Inventory Pematusan",
+    "client": "DSDABM",
+    "period": "Sejak 5 Jul 2022 | Terdokumentasi Mar 2026",
+    "roleType": "pj",
+    "role": "Penanggung jawab proyek (Tim Android 2 orang)",
+    "summary": "Manajemen stok gudang: permintaan dan approval adjust stok. 2026: penanganan upload file di atas 45 MB (server dan kompresi di mobile), validasi proses pengeluaran, dan penanda status pemrosesan barang.",
+    "platform": "Android Native",
+    "language": "Kotlin",
+    "architecture": "MVP",
+    "tags": [
+      "Kotlin",
+      "MVP"
+    ],
+    "images": [
+      "assets/images/projects/inventory-pematusan/1.jpg",
+      "assets/images/projects/inventory-pematusan/2.jpg"
+    ],
+    "placeholders": 0,
+    "links": [],
+    "todo": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 0.489
+  },
+  {
+    "id": "usulan-jalan",
+    "tier": "other",
+    "name": "Usulan Jalan (SI DILAN)",
+    "client": "PU DSDABM",
+    "period": "Maintenance sejak 1 Mar 2025",
+    "roleType": "anggota",
+    "role": "Pemelihara (tim 1 orang)",
+    "summary": "Menyimpan arsip pekerjaan usulan pembangunan jalan dan jembatan secara terstruktur dan mendukung distribusi pekerjaan ke konsultan/surveyor. Maret 2025: default Map bersih dan perbaikan filter pekerjaan.",
+    "platform": "Flutter",
+    "links": [
+      {
+        "label": "App Store",
+        "type": "appstore",
+        "url": "https://apps.apple.com/id/app/usulan-jalan/id6560107508"
+      }
+    ],
+    "todo": [
+      "Tautan App Store dari Anda (listing bernama 'Usulan Jalan'), belum diverifikasi.",
+      "Tautan Google Play belum ada."
+    ],
+    "flutter": "3.10.6",
+    "state": "Provider dan GetX",
+    "tags": [
+      "Flutter",
+      "Provider",
+      "GetX"
+    ],
+    "images": [
+      "assets/images/projects/usulan-jalan-si-dilan/1.jpg",
+      "assets/images/projects/usulan-jalan-si-dilan/2.jpg"
+    ],
+    "placeholders": 0,
+    "contributions": [],
+    "features": [],
+    "aspect": 0.498
+  },
+  {
+    "id": "wika-monitoring",
+    "tier": "other",
+    "name": "Wika Monitoring Proyek",
+    "client": "Wika",
+    "period": "Sejak 29 Mei 2023 | Jun – Jul 2023",
+    "roleType": "mandiri",
+    "role": "Pengembang mandiri (tim 1 orang)",
+    "summary": "Monitoring data proyek: dashboard, chart, role manajemen, daftar proyek, biaya proyek, cashflow, Kurva S, dan tutorial coach mark iOS.",
+    "platform": "Flutter",
+    "placeholders": 0,
+    "flutter": "3.10.6",
+    "state": "Provider dan GetX",
+    "tags": [
+      "Flutter",
+      "Provider",
+      "GetX"
+    ],
+    "images": [
+      "assets/images/projects/wika-monitoring/1.png"
+    ],
+    "links": [],
+    "todo": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 0.493
+  },
+  {
+    "id": "wms-2ce",
+    "tier": "other",
+    "name": "WMS 2CE (Customer dan Driver)",
+    "client": "Petrokimia Gresik",
+    "period": "29 Mei – 24 Jul 2024",
+    "roleType": "mandiri",
+    "role": "Pengembang mandiri (tim 1 orang)",
+    "summary": "Monitoring pengantaran pupuk, terdiri dari dua aplikasi mobile: Customer dan Driver.",
+    "platform": "Flutter",
+    "flutter": "3.19.6",
+    "state": "Provider dan GetX",
+    "tags": [
+      "Flutter",
+      "Provider",
+      "GetX"
+    ],
+    "images": [
+      "assets/images/projects/wms-2ce-customer/1.jpg",
+      "assets/images/projects/wms-2ce-customer/2.jpg",
+      "assets/images/projects/wms-2ce-driver/1.jpg",
+      "assets/images/projects/wms-2ce-driver/2.jpg"
+    ],
+    "placeholders": 0,
+    "links": [],
+    "todo": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 0.5
+  },
+  {
+    "id": "samid-drainase",
+    "tier": "other",
+    "name": "Samid Drainase",
+    "client": "DSDABM",
+    "period": "18 Jan – 28 Feb 2025 | Maintenance Apr 2025",
+    "roleType": "mandiri",
+    "role": "Pengembang mandiri (tim 1 orang)",
+    "summary": "Monitoring infrastruktur drainase untuk role Manajemen dan Rayon: dashboard Satgas, peta sistem drainase, dan komponen (rumah pompa, saluran, sarana).",
+    "platform": "Flutter",
+    "flutter": "3.27.3",
+    "state": "Provider dan GetX",
+    "tags": [
+      "Flutter",
+      "Provider",
+      "GetX"
+    ],
+    "images": [
+      "assets/images/projects/samid-drainase/1.jpg",
+      "assets/images/projects/samid-drainase/2.jpg"
+    ],
+    "placeholders": 0,
+    "links": [],
+    "todo": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 0.511
+  },
+  {
+    "id": "dlh-perantingan",
+    "tier": "other",
+    "name": "DLH Perantingan",
+    "client": "Dinas Lingkungan Hidup",
+    "period": "25 Mar – 17 Apr 2025",
+    "roleType": "mandiri",
+    "role": "Pengembang mandiri (tim 1 orang)",
+    "summary": "Usulan pemotongan dahan ranting: jadwal pekerjaan, progress dan realisasi, serta notifikasi untuk role Rayon dan Tim.",
+    "platform": "Flutter",
+    "todo": [
+      "Nama klien 'DLH' pada dokumen; tulis nama lengkap jika diinginkan."
+    ],
+    "flutter": "3.29.2",
+    "state": "Provider dan GetX",
+    "tags": [
+      "Flutter",
+      "Provider",
+      "GetX"
+    ],
+    "images": [
+      "assets/images/projects/dlh-perantingan/1.jpg",
+      "assets/images/projects/dlh-perantingan/2.jpg"
+    ],
+    "placeholders": 0,
+    "links": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 0.519
+  },
+  {
+    "id": "pgn-jaringan-gas",
+    "tier": "other",
+    "name": "PGN – Jaringan Gas",
+    "client": "PGN",
+    "period": "3 – 5 Mar 2025",
+    "roleType": "mandiri",
+    "role": "Pengembang mandiri (tim 1 orang)",
+    "summary": "Monitoring jaringan gas: daftar pelanggan, form BAKKP (validasi dan persetujuan), dan pemindaian QR untuk progress pemasangan.",
+    "platform": "Flutter",
+    "placeholders": 0,
+    "flutter": "3.29.0",
+    "state": "Provider dan GetX",
+    "tags": [
+      "Flutter",
+      "Provider",
+      "GetX"
+    ],
+    "images": [
+      "assets/images/projects/pgn-jaringan-gas/1.png"
+    ],
+    "links": [],
+    "todo": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 0.449
+  },
+  {
+    "id": "dishub-esurat",
+    "tier": "other",
+    "name": "Dishub eSurat",
+    "client": "Dinas Perhubungan Kota Surabaya",
+    "period": "Mulai 7 Apr 2022 | Kontribusi 20 Okt 2022 | Maintenance 2022 – 2023",
+    "roleType": "anggota",
+    "role": "Anggota tim (3 orang)",
+    "summary": "Aplikasi e-surat: Surat Keluar, Surat Cuti, Surat Izin Kios, Notifikasi, dan Arsip Surat; perbaikan logout, rollback, loading, dan tampilan PDF.",
+    "platform": "Flutter",
+    "flutter": "3.10.6",
+    "state": "Provider dan GetX",
+    "tags": [
+      "Flutter",
+      "Provider",
+      "GetX"
+    ],
+    "images": [
+      "assets/images/projects/dishub-esurat/1.jpg",
+      "assets/images/projects/dishub-esurat/2.jpg"
+    ],
+    "placeholders": 0,
+    "links": [],
+    "todo": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 0.504
+  },
+  {
+    "id": "imeco",
+    "tier": "other",
+    "name": "Imeco Case Management",
+    "client": "Imeco",
+    "period": "14 Mar – 13 Jul 2022",
+    "roleType": "anggota",
+    "role": "Anggota tim (3 orang)",
+    "summary": "Pengelolaan identifikasi, pelaporan, dan penyelesaian kasus. Kontribusi: menu Cases, Value Capture Amount, dan Equipment (List, Update, Delete).",
+    "platform": "Flutter",
+    "todo": [
+      "Versi Flutter tidak ada di dokumen sumber (portofolio lama: 3.3.5)."
+    ],
+    "state": "Provider, Riverpod, dan GetX",
+    "tags": [
+      "Flutter",
+      "Provider",
+      "Riverpod",
+      "GetX"
+    ],
+    "images": [
+      "assets/images/projects/imeco/1.jpg",
+      "assets/images/projects/imeco/2.jpg"
+    ],
+    "placeholders": 0,
+    "links": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 0.502
+  },
+  {
+    "id": "healthy-hub",
+    "tier": "other",
+    "name": "Healthy Hub Mobile Store",
+    "client": "Ladang Lima",
+    "period": "30 Nov 2022 – 12 Apr 2023",
+    "roleType": "anggota",
+    "role": "Anggota tim (3 orang)",
+    "summary": "Aplikasi jual beli online. Kontribusi: Cart, Checkout, Wishlist, Banner, Product Setting, dan Profile.",
+    "platform": "Flutter",
+    "flutter": "3.3.5",
+    "state": "Provider, Riverpod, dan GetX",
+    "tags": [
+      "Flutter",
+      "Provider",
+      "Riverpod",
+      "GetX"
+    ],
+    "images": [
+      "assets/images/projects/healthy-hub/1.jpg",
+      "assets/images/projects/healthy-hub/2.jpg"
+    ],
+    "placeholders": 0,
+    "links": [],
+    "todo": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 0.51
+  },
+  {
+    "id": "bakesbangpol-lapor",
+    "tier": "other",
+    "name": "Bakesbangpol Lapor",
+    "client": "Bakesbangpol Surabaya",
+    "period": "Kontribusi sejak 18 Okt 2022",
+    "roleType": "anggota",
+    "role": "Anggota tim (3 orang)",
+    "summary": "Aplikasi koresponden untuk mencatat kejadian penting di Surabaya. Kontribusi: fitur Kalender Lapor.",
+    "platform": "Flutter",
+    "flutter": "3.3.5",
+    "state": "Provider dan GetX",
+    "tags": [
+      "Flutter",
+      "Provider",
+      "GetX"
+    ],
+    "images": [
+      "assets/images/projects/bakesbangpol-lapor/1.jpg",
+      "assets/images/projects/bakesbangpol-lapor/2.jpg"
+    ],
+    "placeholders": 0,
+    "links": [],
+    "todo": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 0.507
+  },
+  {
+    "id": "dishub-ependapatan",
+    "tier": "other",
+    "name": "Dishub ePendapatan",
+    "client": "Dinas Perhubungan Kota Surabaya",
+    "period": "1 Mar 2022 – 6 Jun 2026",
+    "roleType": "mandiri",
+    "role": "Pengembang mandiri (tim 1 orang)",
+    "summary": "Dashboard pendapatan Dishub (target dan realisasi): Parkir, Terminal, Pengujian Kendaraan, Izin Trayek, BLUD Suroboyo Bus, dan Denda Perda.",
+    "platform": "Flutter",
+    "flutter": "3.3.5",
+    "state": "Provider dan GetX",
+    "tags": [
+      "Flutter",
+      "Provider",
+      "GetX"
+    ],
+    "images": [
+      "assets/images/projects/dishub-ependapatan/1.jpg",
+      "assets/images/projects/dishub-ependapatan/2.jpg"
+    ],
+    "placeholders": 0,
+    "links": [],
+    "todo": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 0.512
+  },
+  {
+    "id": "maintenance-kendaraan-dinas",
+    "tier": "other",
+    "name": "Maintenance Kendaraan Dinas",
+    "client": "Dinas Perhubungan Kota Surabaya",
+    "period": "Dev 6 Mei – 15 Jun 2023 | Maintenance Apr, Jun, Sep 2024",
+    "roleType": "mandiri",
+    "role": "Pengembang mandiri (tim 1 orang)",
+    "summary": "Aplikasi web Flutter untuk maintenance kendaraan dinas: alur approval berjenjang, role Bidang, cetak estimasi, export Excel, dan master data.",
+    "platform": "Flutter Web",
+    "flutter": "3.24.2",
+    "state": "Provider dan GetX",
+    "tags": [
+      "Flutter Web",
+      "Provider",
+      "GetX"
+    ],
+    "images": [
+      "assets/images/projects/maintenance-kendaraan-dinas/1.jpg"
+    ],
+    "placeholders": 0,
+    "links": [],
+    "todo": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 1.588
+  },
+  {
+    "id": "rindu",
+    "tier": "other",
+    "name": "RINDU – Rekapitulasi Data Industri",
+    "client": "Dinas Perindustrian dan Tenaga Kerja Kota Surabaya",
+    "period": "Maintenance Feb, Mei, Agu 2023",
+    "roleType": "anggota",
+    "role": "Anggota tim (2 orang)",
+    "summary": "Checklist inspeksi ketersediaan komponen industri: validasi input, form tenaga kerja, detail verifikasi survey, tanda tangan, dan format nilai investasi.",
+    "platform": "Flutter",
+    "todo": [],
+    "flutter": "3.3.5",
+    "state": "Provider dan GetX",
+    "tags": [
+      "Flutter",
+      "Provider",
+      "GetX"
+    ],
+    "images": [
+      "assets/images/projects/rindu/1.jpg",
+      "assets/images/projects/rindu/2.jpg"
+    ],
+    "placeholders": 0,
+    "links": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 0.494
+  },
+  {
+    "id": "dishub-parkir-retribusi",
+    "tier": "other",
+    "name": "Dishub Parkir (Retribusi)",
+    "client": "Dinas Perhubungan Kota Surabaya",
+    "period": "",
+    "roleType": "anggota",
+    "role": "",
+    "summary": "Mencatat retribusi biaya parkir setiap kendaraan dan pemetaan tugas juru parkir per wilayah. Berbeda dari Dishub Parkir (voucher) 2026.",
+    "platform": "Flutter",
+    "todo": [],
+    "flutter": "2.10.4",
+    "state": "Provider dan GetX",
+    "tags": [
+      "Flutter",
+      "Provider",
+      "GetX"
+    ],
+    "images": [
+      "assets/images/projects/dishub-parkir-retribusi/1.jpg",
+      "assets/images/projects/dishub-parkir-retribusi/2.jpg"
+    ],
+    "placeholders": 0,
+    "links": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 0.519
+  },
+  {
+    "id": "bea-cukai",
+    "tier": "other",
+    "name": "MyCesia dan Mobile BeaCukai",
+    "client": "Direktorat Jenderal Bea dan Cukai",
+    "period": "Sep – Des 2025 (penempatan)",
+    "roleType": "anggota",
+    "role": "Middle Mobile Programmer (penempatan)",
+    "summary": "Aplikasi Android native (Java): pengembangan fitur baru dan perbaikan bug; merefaktor fitur yang menjadi tanggung jawab saya ke Clean Architecture dengan struktur modular (bukan seluruh aplikasi).",
+    "platform": "Android Native",
+    "placeholders": 0,
+    "todo": [],
+    "language": "Java",
+    "architecture": "Clean Architecture (fitur tanggung jawab saya), modular",
+    "tags": [
+      "Java",
+      "Android",
+      "Clean Architecture",
+      "Modular"
+    ],
+    "images": [
+      "assets/images/projects/bea-cukai/1.png"
+    ],
+    "links": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 0.537
+  },
+  {
+    "id": "prediksi-gaji",
+    "tier": "personal",
+    "name": "Prediksi Gaji",
+    "client": "Proyek pribadi / pembelajaran",
+    "platform": "Flutter",
+    "period": "",
+    "roleType": "mandiri",
+    "role": "Proyek pribadi",
+    "summary": "Aplikasi demo untuk memprediksi besaran gaji berdasarkan pengalaman kerja.",
+    "model": "Linear Regression",
+    "images": [
+      "assets/images/projects/prediksi-gaji/1.jpg"
+    ],
+    "todo": [
+      "Python dan model per aplikasi hanya dari portofolio lama; konfirmasi sebelum final."
+    ],
+    "flutter": "3.38.7",
+    "state": "Provider dan Bloc Cubit",
+    "architecture": "Clean Architecture",
+    "tags": [
+      "Flutter",
+      "Python 3.12.7",
+      "Clean Architecture",
+      "Cubit",
+      "Linear Regression"
+    ],
+    "placeholders": 0,
+    "links": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 0.478
+  },
+  {
+    "id": "prediksi-keuntungan",
+    "tier": "personal",
+    "name": "Prediksi Keuntungan Perusahaan",
+    "client": "Proyek pribadi / pembelajaran",
+    "platform": "Flutter",
+    "period": "",
+    "roleType": "mandiri",
+    "role": "Proyek pribadi",
+    "summary": "Aplikasi demo untuk memprediksi tingkat keuntungan perusahaan berdasarkan faktor yang relevan.",
+    "model": "Multiple Linear Regression",
+    "images": [
+      "assets/images/projects/prediksi-keuntungan/1.jpg"
+    ],
+    "todo": [
+      "Python dan model per aplikasi hanya dari portofolio lama; konfirmasi sebelum final."
+    ],
+    "flutter": "3.38.7",
+    "state": "Provider dan Bloc Cubit",
+    "architecture": "Clean Architecture",
+    "tags": [
+      "Flutter",
+      "Python 3.12.7",
+      "Clean Architecture",
+      "Cubit",
+      "Multiple Linear Regression"
+    ],
+    "placeholders": 0,
+    "links": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 0.477
+  },
+  {
+    "id": "prediksi-asuransi",
+    "tier": "personal",
+    "name": "Prediksi Asuransi Kesehatan",
+    "client": "Proyek pribadi / pembelajaran",
+    "platform": "Flutter",
+    "period": "",
+    "roleType": "mandiri",
+    "role": "Proyek pribadi",
+    "summary": "Aplikasi demo untuk memprediksi biaya layanan kesehatan berdasarkan faktor yang relevan.",
+    "model": "TensorFlow Regression",
+    "images": [
+      "assets/images/projects/prediksi-asuransi/1.jpg"
+    ],
+    "todo": [
+      "Python dan model per aplikasi hanya dari portofolio lama; konfirmasi sebelum final."
+    ],
+    "flutter": "3.38.7",
+    "state": "Provider dan Bloc Cubit",
+    "architecture": "Clean Architecture",
+    "tags": [
+      "Flutter",
+      "Python 3.12.7",
+      "Clean Architecture",
+      "Cubit",
+      "TensorFlow Regression"
+    ],
+    "placeholders": 0,
+    "links": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 0.477
+  },
+  {
+    "id": "fashion-mnist",
+    "tier": "personal",
+    "name": "Prediksi Fashion MNIST",
+    "client": "Proyek pribadi / pembelajaran",
+    "platform": "Flutter",
+    "period": "",
+    "roleType": "mandiri",
+    "role": "Proyek pribadi",
+    "summary": "Aplikasi demo untuk mengklasifikasikan gambar dari dataset Fashion MNIST.",
+    "model": "TensorFlow Classification",
+    "images": [
+      "assets/images/projects/fashion-mnist/1.jpg"
+    ],
+    "todo": [
+      "Python dan model per aplikasi hanya dari portofolio lama; konfirmasi sebelum final."
+    ],
+    "flutter": "3.38.7",
+    "state": "Provider dan Bloc Cubit",
+    "architecture": "Clean Architecture",
+    "tags": [
+      "Flutter",
+      "Python 3.12.7",
+      "Clean Architecture",
+      "Cubit",
+      "TensorFlow Classification"
+    ],
+    "placeholders": 0,
+    "links": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 0.476
+  },
+  {
+    "id": "food-vision",
+    "tier": "personal",
+    "name": "Food Vision",
+    "client": "Proyek pribadi / pembelajaran",
+    "platform": "Flutter",
+    "period": "",
+    "roleType": "mandiri",
+    "role": "Proyek pribadi",
+    "summary": "Aplikasi demo untuk mengklasifikasikan gambar makanan dengan Computer Vision.",
+    "model": "TensorFlow CNN",
+    "images": [
+      "assets/images/projects/food-vision/1.jpg",
+      "assets/images/projects/food-vision/2.jpg"
+    ],
+    "todo": [
+      "Python dan model per aplikasi hanya dari portofolio lama; konfirmasi sebelum final."
+    ],
+    "flutter": "3.38.7",
+    "state": "Provider dan Bloc Cubit",
+    "architecture": "Clean Architecture",
+    "tags": [
+      "Flutter",
+      "Python 3.12.7",
+      "Clean Architecture",
+      "Cubit",
+      "TensorFlow CNN"
+    ],
+    "placeholders": 0,
+    "links": [],
+    "contributions": [],
+    "features": [],
+    "aspect": 0.476
+  }
+]

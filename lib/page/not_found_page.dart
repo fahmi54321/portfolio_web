@@ -3,10 +3,11 @@ import 'package:go_router/go_router.dart';
 import 'package:portfolio_web/app/router.dart';
 import 'package:portfolio_web/resource/text_source.dart';
 import 'package:portfolio_web/widget/app_button.dart';
+import 'package:portfolio_web/provider/locale_provider.dart';
 
 class NotFoundPage extends StatelessWidget {
-  const NotFoundPage({super.key, this.message = 'Halaman tidak ditemukan.'});
-  final String message;
+  const NotFoundPage({super.key, this.message});
+  final String? message;
 
   @override
   Widget build(BuildContext context) {
@@ -18,10 +19,13 @@ class NotFoundPage extends StatelessWidget {
           children: [
             Text('404', style: TextSource.display(context)),
             const SizedBox(height: 8),
-            Text(message, style: TextSource.lead(context)),
+            Text(
+              message ?? context.s.notFound,
+              style: TextSource.lead(context),
+            ),
             const SizedBox(height: 24),
             AppButton(
-              label: 'Kembali ke beranda',
+              label: context.s.backHome,
               onTap: () => context.go(AppRoute.home),
               trailingArrow: true,
             ),

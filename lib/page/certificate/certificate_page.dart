@@ -17,6 +17,7 @@ import 'package:portfolio_web/widget/section_heading.dart';
 import 'package:portfolio_web/widget/tech_chip.dart';
 import 'package:portfolio_web/widget/todo_note.dart';
 import 'package:provider/provider.dart';
+import 'package:portfolio_web/provider/locale_provider.dart';
 
 class CertificatePage extends StatelessWidget {
   const CertificatePage({super.key});
@@ -34,9 +35,8 @@ class CertificatePage extends StatelessWidget {
             padding: EdgeInsets.fromLTRB(gutter, 48, gutter, 0),
             child: SectionHeading(
               large: true,
-              label: 'Sertifikasi',
-              title:
-                  '${certs.all.length} sertifikat, ${certs.groups.length} topik',
+              label: context.s.certLabel,
+              title: context.s.certCount(certs.all.length, certs.groups.length),
               subtitle: certs.intro,
               trailing: AppButton(
                 label: certs.folder.label,
@@ -114,9 +114,7 @@ class _CertCard extends StatelessWidget {
     return Pressable(
       onTap: onTap,
       borderRadius: RadiusSource.lg,
-      semanticLabel: hasImage
-          ? 'Perbesar sertifikat ${cert.title}'
-          : cert.title,
+      semanticLabel: hasImage ? context.s.zoomCert(cert.title) : cert.title,
       cursor: hasImage ? SystemMouseCursors.zoomIn : null,
       builder: (c, hover, _) => AnimatedContainer(
         duration: Motion.base,
@@ -168,7 +166,7 @@ class _CertCard extends StatelessWidget {
                             ),
                             const SizedBox(height: 8),
                             Text(
-                              'Gambar sertifikat belum tersedia',
+                              context.s.certImageMissing,
                               style: TextSource.caption(),
                             ),
                           ],

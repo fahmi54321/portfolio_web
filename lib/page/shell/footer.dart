@@ -4,7 +4,6 @@ import 'package:portfolio_web/page/shell/nav_bar.dart';
 import 'package:portfolio_web/provider/portfolio_provider.dart';
 import 'package:portfolio_web/resource/color_source.dart';
 import 'package:portfolio_web/resource/dimens.dart';
-import 'package:portfolio_web/resource/strings.dart';
 import 'package:portfolio_web/resource/text_source.dart';
 import 'package:portfolio_web/util/icon_map.dart';
 import 'package:portfolio_web/util/launcher.dart';
@@ -12,6 +11,7 @@ import 'package:portfolio_web/widget/app_button.dart';
 import 'package:portfolio_web/widget/page_container.dart';
 import 'package:portfolio_web/widget/pressable.dart';
 import 'package:provider/provider.dart';
+import 'package:portfolio_web/provider/locale_provider.dart';
 
 class SiteFooter extends StatelessWidget {
   const SiteFooter({super.key});
@@ -21,6 +21,7 @@ class SiteFooter extends StatelessWidget {
     final p = context.watch<PortfolioProvider>();
     if (!p.isReady) return const SizedBox(height: 80);
     final profile = p.data.profile;
+    final navEntries = navEntriesFor(context.s);
     final mobile = Responsive.isMobile(context);
     final contacts = Wrap(
       spacing: 10,
@@ -99,7 +100,7 @@ class SiteFooter extends StatelessWidget {
               ),
             const SizedBox(height: 28),
             Text(
-              '© ${DateTime.now().year} ${profile.name}. ${AppStrings.madeWith}.',
+              '© ${DateTime.now().year} ${profile.name}. ${context.s.madeWith}.',
               style: TextSource.caption(),
             ),
           ],

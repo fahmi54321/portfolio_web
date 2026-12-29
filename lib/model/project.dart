@@ -62,12 +62,6 @@ class Project {
   bool get hasImages => images.isNotEmpty;
   bool get isNative => platform == 'Android Native';
 
-  String get roleLabel => switch (roleType) {
-    'pj' => 'Penanggung jawab',
-    'mandiri' => 'Mandiri',
-    _ => 'Tim',
-  };
-
   factory Project.fromJson(Map<String, dynamic> j) => Project(
     id: j['id'] as String,
     tier: ProjectTier.values.firstWhere((t) => t.name == j['tier']),

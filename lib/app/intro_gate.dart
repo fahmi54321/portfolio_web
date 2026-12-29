@@ -6,6 +6,7 @@ import 'package:portfolio_web/resource/color_source.dart';
 import 'package:portfolio_web/resource/motion.dart';
 import 'package:portfolio_web/resource/text_source.dart';
 import 'package:provider/provider.dart';
+import 'package:portfolio_web/provider/locale_provider.dart';
 
 /// Memberi tahu widget lain (mis. hero) kapan animasi pembuka selesai.
 class IntroState extends InheritedNotifier<ValueNotifier<bool>> {
@@ -41,12 +42,14 @@ class _IntroGateState extends State<IntroGate> with TickerProviderStateMixin {
   );
   final ValueNotifier<bool> _done = ValueNotifier(false);
   bool _started = false;
+  // Disimpan agar dispose() tidak mencari provider lewat context yang sudah nonaktif.
+  late PortfolioProvider _provider;
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    final ready = context.read<PortfolioProvider>().isReady;
-    if (!ready) context.read<PortfolioProvider>().addListener(_onData);
+    _provider = context.read<PortfolioProvider>();
+    if (!_provider.isReady) _provider.addListener(_onData);
     _maybeFinish();
   }
 
@@ -79,7 +82,7 @@ class _IntroGateState extends State<IntroGate> with TickerProviderStateMixin {
 
   @override
   void dispose() {
-    context.read<PortfolioProvider>().removeListener(_onData);
+    _provider.removeListener(_onData);
     _draw.dispose();
     _out.dispose();
     _done.dispose();
@@ -101,73 +104,74 @@ class _IntroGateState extends State<IntroGate> with TickerProviderStateMixin {
                 ignoring: _done.value,
                 child: FadeTransition(
                   opacity: ReverseAnimation(_out),
-                  child: Container(
-                    color: ColorSource.bg,
-                    alignment: Alignment.center,
-                    child: error
-                        ? Text(
-                            'Gagal memuat data portofolio.',
-                            style: TextSource.bodyM(context),
-                          )
-                        : AnimatedBuilder(
-                            animation: _draw,
-                            builder: (context, _) => Column(
-                              mainAxisSize: MainAxisSize.min,
-                              children: [
-                                SizedBox(
-                                  width: 96,
-                                  height: 96,
-                                  child: CustomPaint(
-                                    painter: _RingPainter(
-                                      Curves.easeInOut.transform(_draw.value),
-                                    ),
-                                    child: Center(
-                                      child: Opacity(
-                                        opacity: Curves.easeIn.transform(
-                                          ((_draw.value - 0.2) / 0.5).clamp(
-                                            0.0,
-                                            1.0,
+                  child: Scaffold(
+                    backgroundColor: ColorSource.bg,
+                    body: Center(
+                      child: error
+                          ? Text(
+                              context.s.loadFailed,
+                              style: TextSource.bodyM(context),
+                            )
+                          : AnimatedBuilder(
+                              animation: _draw,
+                              builder: (context, _) => Column(
+                                mainAxisSize: MainAxisSize.min,
+                                children: [
+                                  SizedBox(
+                                    width: 96,
+                                    height: 96,
+                                    child: CustomPaint(
+                                      painter: _RingPainter(
+                                        Curves.easeInOut.transform(_draw.value),
+                                      ),
+                                      child: Center(
+                                        child: Opacity(
+                                          opacity: Curves.easeIn.transform(
+                                            ((_draw.value - 0.2) / 0.5).clamp(
+                                              0.0,
+                                              1.0,
+                                            ),
                                           ),
-                                        ),
-                                        child: Text(
-                                          'FA',
-                                          style: TextSource.h2(context)
-                                              .copyWith(
-                                                color: ColorSource.accent,
-                                                fontSize: 32,
-                                              ),
+                                          child: Text(
+                                            'FA',
+                                            style: TextSource.h2(context)
+                                                .copyWith(
+                                                  color: ColorSource.accent,
+                                                  fontSize: 32,
+                                                ),
+                                          ),
                                         ),
                                       ),
                                     ),
                                   ),
-                                ),
-                                const SizedBox(height: 22),
-                                Opacity(
-                                  opacity: ((_draw.value - 0.4) / 0.4).clamp(
-                                    0.0,
-                                    1.0,
-                                  ),
-                                  child: Text(
-                                    'Fahmi Abdul Aziz',
-                                    style: TextSource.h4(context),
-                                  ),
-                                ),
-                                const SizedBox(height: 4),
-                                Opacity(
-                                  opacity: ((_draw.value - 0.55) / 0.4).clamp(
-                                    0.0,
-                                    1.0,
-                                  ),
-                                  child: Text(
-                                    'MOBILE DEVELOPER',
-                                    style: TextSource.label(
-                                      color: ColorSource.textMuted,
+                                  const SizedBox(height: 22),
+                                  Opacity(
+                                    opacity: ((_draw.value - 0.4) / 0.4).clamp(
+                                      0.0,
+                                      1.0,
+                                    ),
+                                    child: Text(
+                                      'Fahmi Abdul Aziz',
+                                      style: TextSource.h4(context),
                                     ),
                                   ),
-                                ),
-                              ],
+                                  const SizedBox(height: 4),
+                                  Opacity(
+                                    opacity: ((_draw.value - 0.55) / 0.4).clamp(
+                                      0.0,
+                                      1.0,
+                                    ),
+                                    child: Text(
+                                      'MOBILE DEVELOPER',
+                                      style: TextSource.label(
+                                        color: ColorSource.textMuted,
+                                      ),
+                                    ),
+                                  ),
+                                ],
+                              ),
                             ),
-                          ),
+                    ),
                   ),
                 ),
               ),

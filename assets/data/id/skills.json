@@ -89,7 +89,11 @@
             "Unit & Widget Testing",
             "Python",
             "Flask",
-            "TensorFlow"
+            "TensorFlow",
+            "MVVM",
+            "Anaconda",
+            "Spyder",
+            "Jupyter Notebook"
           ]
         }
       ]
@@ -128,7 +132,6 @@
     "MVP"
   ],
   "todo": [
-    "Chip MVVM, Anaconda, Spyder, Jupyter dari portofolio lama tidak dimasukkan karena tidak ada di CV. Tambahkan jika memang ingin ditampilkan.",
     "Soft skills lama dihapus karena tanpa bukti konkret."
   ]
 }

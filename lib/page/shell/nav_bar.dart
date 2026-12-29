@@ -9,12 +9,14 @@ import 'package:portfolio_web/resource/color_source.dart';
 import 'package:portfolio_web/resource/dimens.dart';
 import 'package:portfolio_web/resource/motion.dart';
 import 'package:portfolio_web/resource/strings.dart';
+import 'package:portfolio_web/widget/lang_switch.dart';
 import 'package:portfolio_web/resource/text_source.dart';
 import 'package:portfolio_web/util/launcher.dart';
 import 'package:portfolio_web/widget/app_button.dart';
 import 'package:portfolio_web/widget/pressable.dart';
 import 'package:portfolio_web/widget/scroll_scope.dart';
 import 'package:provider/provider.dart';
+import 'package:portfolio_web/provider/locale_provider.dart';
 
 class NavEntry {
   const NavEntry(this.label, this.path);
@@ -22,17 +24,26 @@ class NavEntry {
   final String path;
 }
 
-const navEntries = [
-  NavEntry(AppStrings.navHome, AppRoute.home),
-  NavEntry(AppStrings.navResume, AppRoute.resume),
-  NavEntry(AppStrings.navPortfolio, AppRoute.portfolio),
-  NavEntry(AppStrings.navEbook, AppRoute.ebook),
-  NavEntry(AppStrings.navCert, AppRoute.certificate),
+/// Urutan menu; label mengikuti bahasa aktif.
+List<NavEntry> navEntriesFor(AppStrings s) => [
+  NavEntry(s.navHome, AppRoute.home),
+  NavEntry(s.navResume, AppRoute.resume),
+  NavEntry(s.navPortfolio, AppRoute.portfolio),
+  NavEntry(s.navEbook, AppRoute.ebook),
+  NavEntry(s.navCert, AppRoute.certificate),
+];
+
+const _navPaths = [
+  AppRoute.home,
+  AppRoute.resume,
+  AppRoute.portfolio,
+  AppRoute.ebook,
+  AppRoute.certificate,
 ];
 
 int activeNavIndex(String location) {
-  for (var i = navEntries.length - 1; i > 0; i--) {
-    if (location.startsWith(navEntries[i].path)) return i;
+  for (var i = _navPaths.length - 1; i > 0; i--) {
+    if (location.startsWith(_navPaths[i])) return i;
   }
   return 0;
 }
@@ -82,15 +93,19 @@ class NavBar extends StatelessWidget {
                   children: [
                     const _Logo(),
                     const Spacer(),
-                    if (mobile)
+                    if (mobile) ...[
+                      const LangSwitch(),
+                      const SizedBox(width: 4),
                       IconButton(
-                        tooltip: 'Buka menu',
+                        tooltip: context.s.openMenu,
                         onPressed: () => MobileMenu.show(context, active),
                         icon: const Icon(Icons.menu_rounded, size: 26),
-                      )
-                    else ...[
+                      ),
+                    ] else ...[
                       _NavPill(active: active),
                       const Spacer(),
+                      const LangSwitch(),
+                      const SizedBox(width: 12),
                       _ContactCta(),
                     ],
                   ],
@@ -139,7 +154,7 @@ class _Logo extends StatelessWidget {
     return Pressable(
       onTap: () => context.go(AppRoute.home),
       borderRadius: 12,
-      semanticLabel: 'Beranda',
+      semanticLabel: context.s.homeLabel,
       builder: (context, active, pressed) => Padding(
         padding: const EdgeInsets.symmetric(vertical: 6, horizontal: 4),
         child: Row(
@@ -187,6 +202,7 @@ class _NavPill extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final style = TextSource.nav();
+    final navEntries = navEntriesFor(context.s);
     final widths = [
       for (final e in navEntries)
         (TextPainter(
@@ -270,7 +286,7 @@ class _ContactCta extends StatelessWidget {
     final p = context.watch<PortfolioProvider>();
     final mail = p.isReady ? p.data.profile.contact('Email')?.url : null;
     return AppButton(
-      label: 'Hubungi saya',
+      label: context.s.contactMe,
       icon: Icons.mail_outline_rounded,
       kind: ButtonKind.secondary,
       compact: true,

@@ -1,0 +1,67 @@
+{
+  "company": "Energeek",
+  "context": "Mobile team of 2 developers (together with a Senior Mobile Developer); project owner (repository, branches, task allocation, publishing); coordinating progress and blockers with the Project Manager.",
+  "positions": [
+    {
+      "role": "Middle Mobile Programmer",
+      "period": "Sep 2025 – Present",
+      "kind": "role",
+      "current": true,
+      "subtitle": "",
+      "bullets": [
+        "Built 4 new apps with Clean Architecture from the start (2026): DWP Berdaya ESS, Dishub Parkir, Posko Inventori Bojonegoro, and E-Nusantara.",
+        "Applied HTTP interceptors, Firebase Crashlytics, BigQuery, and encrypted local storage across all four apps.",
+        "Migrated ESS Energeek to Clean Architecture (2026): restructured the whole app, previously built with Provider, into three layers: Data, Domain, and Presentation.",
+        "Contributed to Surabaya Tax (Clean Architecture + BLoC, team of 4) as the owner of the ABT Tax module.",
+        "Project owner for: E-Office KSI (full; limited involvement during the Customs and Excise placement), DWP Berdaya and Sarpras Phase 3 (assisted by a teammate), as well as KSI ESS, Sigap Jalan, Posko, and Inventory Pematusan (back on them since early 2026).",
+        "Maintained production apps: KSI ESS (face-detection attendance, tiered approvals) and E-Office KSI (refresh token, OTP); updated both to meet Google Play requirements (Jul 2026).",
+        "Maintained Kotlin Android apps (MVP, XML UI, Retrofit): Dishub PAD Terminal and Inventory Pematusan."
+      ]
+    },
+    {
+      "role": "Middle Mobile Programmer (Customs and Excise Placement)",
+      "period": "Sep 2025 – Dec 2025",
+      "kind": "placement",
+      "current": false,
+      "subtitle": "Energeek, placed at the Directorate General of Customs and Excise | Native Android (Java): MyCesia and Mobile BeaCukai",
+      "bullets": [
+        "Developed new features and fixed bugs in MyCesia and Mobile BeaCukai.",
+        "Refactored the features I was responsible for to Clean Architecture (Data, Domain, Presentation) with a modular structure (not the whole app)."
+      ]
+    },
+    {
+      "role": "Junior Mobile Programmer",
+      "period": "Jan 2022 – Aug 2025",
+      "kind": "role",
+      "current": false,
+      "subtitle": "",
+      "bullets": [
+        "Worked on features in team projects (Imeco, Dishub eSurat, Healthy Hub), then built apps independently, including WMS Manajemen Asset (3 roles, Jul – Oct 2024) and Maintenance Kendaraan Dinas (Flutter Web).",
+        "Took project ownership: WMS Alat Berat (2024, assisted by one teammate) and Sarpras Phase 2 (Dec 2024 – Jan 2025: coordination, task allocation, code review). Also maintained KSI ESS, Posko, and Inventory Pematusan since 2022 and Sigap Jalan since Mar 2025, as the owner before the Customs and Excise placement.",
+        "Migrated E-Office KSI from native Kotlin to Flutter (May – Jun 2025): built nearly all core features, including SSO and push notifications. Afterwards became the full owner of the app.",
+        "Team member on WMS Pupuk Indonesia (APG GI/GR integration, IQC module, go-live preparation)."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Diploma in Information Management (D3)",
+      "school": "Politeknik Negeri Padang",
+      "period": "Jan 2018 – Oct 2021",
+      "todo": [
+        "Education dates have not been confirmed."
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "name": "Indonesian",
+      "level": "Native speaker"
+    },
+    {
+      "name": "English",
+      "level": "Basic (reading, writing, listening); limited speaking"
+    }
+  ],
+  "publication": "Author and self-publisher of 26 technical e-book parts (Flutter Clean Architecture, Dependency Injection, Jetpack Compose, Unit Testing & TDD, Machine Learning, TensorFlow with Flutter)."
+}

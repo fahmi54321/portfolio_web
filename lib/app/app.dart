@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:portfolio_web/app/intro_gate.dart';
 import 'package:portfolio_web/app/router.dart';
 import 'package:portfolio_web/resource/color_source.dart';
-import 'package:portfolio_web/resource/strings.dart';
+import 'package:portfolio_web/provider/locale_provider.dart';
 
 class PortfolioApp extends StatefulWidget {
   const PortfolioApp({super.key});
@@ -25,7 +25,7 @@ class _PortfolioAppState extends State<PortfolioApp> {
   @override
   Widget build(BuildContext context) {
     return MaterialApp.router(
-      title: AppStrings.siteTitle,
+      title: context.s.siteTitle,
       debugShowCheckedModeBanner: false,
       routerConfig: _router,
       scrollBehavior: const _WebScrollBehavior(),

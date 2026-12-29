@@ -15,6 +15,7 @@ import 'package:portfolio_web/widget/hero_line.dart';
 import 'package:portfolio_web/widget/page_container.dart';
 import 'package:portfolio_web/widget/reveal.dart';
 import 'package:portfolio_web/widget/typing_text.dart';
+import 'package:portfolio_web/provider/locale_provider.dart';
 
 class HeroSection extends StatelessWidget {
   const HeroSection({super.key, required this.data});
@@ -51,7 +52,7 @@ class HeroSection extends StatelessWidget {
                 ),
               ),
               const SizedBox(width: 12),
-              Text('HALO, SAYA', style: TextSource.label()),
+              Text(context.s.heroHello, style: TextSource.label()),
             ],
           ),
         ),
@@ -78,7 +79,7 @@ class HeroSection extends StatelessWidget {
             mainAxisSize: MainAxisSize.min,
             children: [
               Text(
-                'Saya ',
+                context.s.heroIm,
                 style: TextSource.h3(context).copyWith(
                   color: ColorSource.textSecondary,
                   fontWeight: FontWeight.w400,
@@ -111,12 +112,12 @@ class HeroSection extends StatelessWidget {
             runSpacing: 14,
             children: [
               AppButton(
-                label: 'Lihat proyek',
+                label: context.s.viewProjects,
                 trailingArrow: true,
                 onTap: () => context.go(AppRoute.portfolio),
               ),
               AppButton(
-                label: 'Hubungi saya',
+                label: context.s.contactMe,
                 icon: Icons.mail_outline_rounded,
                 kind: ButtonKind.secondary,
                 onTap: () => openUrl(profile.contact('Email')?.url ?? ''),
@@ -186,15 +187,15 @@ class _Stats extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final items = <(double, int, String, String)>[
-      (data.profile.yearsOfExperience(), 1, '+', 'Tahun pengalaman'),
+      (data.profile.yearsOfExperience(), 1, '+', context.s.statYears),
       (
         (data.featured.length + data.others.length).toDouble(),
         0,
         '',
-        'Proyek aplikasi',
+        context.s.statProjects,
       ),
-      (data.ebooks.totalParts.toDouble(), 0, '', 'Bagian e-book'),
-      (data.certificates.all.length.toDouble(), 0, '', 'Sertifikat'),
+      (data.ebooks.totalParts.toDouble(), 0, '', context.s.statEbookParts),
+      (data.certificates.all.length.toDouble(), 0, '', context.s.statCerts),
     ];
     return Reveal(
       child: Container(

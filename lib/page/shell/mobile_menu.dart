@@ -4,6 +4,7 @@ import 'package:portfolio_web/page/shell/nav_bar.dart';
 import 'package:portfolio_web/resource/color_source.dart';
 import 'package:portfolio_web/resource/motion.dart';
 import 'package:portfolio_web/resource/text_source.dart';
+import 'package:portfolio_web/provider/locale_provider.dart';
 
 /// Menu layar penuh untuk mobile/tablet dengan item yang muncul bergantian.
 class MobileMenu extends StatelessWidget {
@@ -13,7 +14,7 @@ class MobileMenu extends StatelessWidget {
   static Future<void> show(BuildContext context, int active) {
     return showGeneralDialog(
       context: context,
-      barrierLabel: 'Tutup menu',
+      barrierLabel: context.sRead.closeMenu,
       barrierDismissible: true,
       barrierColor: Colors.transparent,
       transitionDuration: Motion.d(context, const Duration(milliseconds: 350)),
@@ -28,6 +29,7 @@ class MobileMenu extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final reduce = Motion.reduce(context);
+    final navEntries = navEntriesFor(context.s);
     return Material(
       color: ColorSource.bg.withValues(alpha: 0.97),
       child: SafeArea(
@@ -39,7 +41,7 @@ class MobileMenu extends StatelessWidget {
               Align(
                 alignment: Alignment.centerRight,
                 child: IconButton(
-                  tooltip: 'Tutup menu',
+                  tooltip: context.s.closeMenu,
                   onPressed: () => Navigator.of(context).pop(),
                   icon: const Icon(Icons.close_rounded, size: 28),
                 ),

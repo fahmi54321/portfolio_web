@@ -12,6 +12,7 @@ import 'package:portfolio_web/widget/reveal.dart';
 import 'package:portfolio_web/widget/section_heading.dart';
 import 'package:portfolio_web/widget/sliver_content.dart';
 import 'package:provider/provider.dart';
+import 'package:portfolio_web/provider/locale_provider.dart';
 
 class PortfolioPage extends StatefulWidget {
   const PortfolioPage({super.key});
@@ -21,18 +22,19 @@ class PortfolioPage extends StatefulWidget {
 }
 
 class _PortfolioPageState extends State<PortfolioPage> {
-  String _filter = 'Semua';
+  /// null = semua platform (tidak bergantung bahasa).
+  String? _filter;
 
   @override
   Widget build(BuildContext context) {
     final provider = context.watch<PortfolioProvider>();
     if (!provider.isReady) return const SizedBox.shrink();
     final data = provider.data;
-    final platforms = [
-      'Semua',
+    final platforms = <String?>[
+      null,
       ...{for (final p in data.others) p.platform},
     ];
-    final others = _filter == 'Semua'
+    final others = _filter == null
         ? data.others
         : data.others.where((p) => p.platform == _filter).toList();
     final gap = Responsive.sectionGap(context);
@@ -51,10 +53,9 @@ class _PortfolioPageState extends State<PortfolioPage> {
             ),
             child: SectionHeading(
               large: true,
-              label: 'Portofolio',
-              title: 'Proyek yang pernah saya kerjakan',
-              subtitle:
-                  'Aplikasi mobile untuk BUMN dan instansi pemerintah: dari proyek unggulan (studi kasus) hingga proyek ringkas dan proyek pribadi. Pilih salah satu untuk melihat peran, kontribusi, dan teknologinya.',
+              label: context.s.portfolioLabel,
+              title: context.s.portfolioTitle,
+              subtitle: context.s.portfolioSubtitle,
             ),
           ),
         ),
@@ -71,9 +72,9 @@ class _PortfolioPageState extends State<PortfolioPage> {
                 spacing: 10,
                 runSpacing: 10,
                 children: [
-                  _Stat('${data.featured.length}', 'unggulan'),
-                  _Stat('${data.others.length}', 'proyek lain'),
-                  _Stat('${data.personal.length}', 'proyek pribadi'),
+                  _Stat('${data.featured.length}', context.s.countFeatured),
+                  _Stat('${data.others.length}', context.s.countOthers),
+                  _Stat('${data.personal.length}', context.s.countPersonal),
                 ],
               ),
             ),
@@ -81,8 +82,8 @@ class _PortfolioPageState extends State<PortfolioPage> {
         ),
         _subHeading(
           context,
-          'Proyek Unggulan',
-          'Dijelaskan lengkap: peran, kontribusi, fitur, dan teknologi.',
+          context.s.featuredHeading,
+          context.s.featuredHint,
           gap * 0.6,
         ),
         gridPad(
@@ -102,8 +103,8 @@ class _PortfolioPageState extends State<PortfolioPage> {
         ),
         _subHeading(
           context,
-          'Proyek Lainnya',
-          'Ringkas: klien, periode, peran, dan teknologi.',
+          context.s.othersHeading,
+          context.s.othersHint,
           gap * 0.8,
         ),
         SliverToBoxAdapter(
@@ -120,7 +121,7 @@ class _PortfolioPageState extends State<PortfolioPage> {
               children: [
                 for (final f in platforms)
                   _FilterChip(
-                    label: f,
+                    label: f ?? context.s.filterAll,
                     selected: f == _filter,
                     onTap: () => setState(() => _filter = f),
                   ),
@@ -148,8 +149,8 @@ class _PortfolioPageState extends State<PortfolioPage> {
         ),
         _subHeading(
           context,
-          'Proyek Pribadi dan Pembelajaran',
-          'Aplikasi demo Machine Learning dan Deep Learning. Dipisahkan dari proyek klien agar tidak terbaca sebagai pengalaman kerja.',
+          context.s.personalHeading,
+          context.s.personalHint,
           gap * 0.8,
         ),
         gridPad(

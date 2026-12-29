@@ -1,0 +1,82 @@
+{
+  "name": "Fahmi Abdul Aziz",
+  "title": "Mobile Developer",
+  "headline": "Flutter & Android (Kotlin/Java)",
+  "roles": [
+    "Flutter Developer",
+    "Android Developer (Kotlin/Java)",
+    "Clean Architecture Enthusiast"
+  ],
+  "photo": "assets/images/profile/image.png",
+  "tagline": "Building mobile apps for state-owned enterprises and government agencies, from the first feature to production support.",
+  "about": [
+    "Mobile Developer with nearly 5 years of professional experience building and maintaining Flutter and native Android (Kotlin/Java) apps for state-owned enterprises and government agencies: Krakatau Steel, Pupuk Indonesia, Petrokimia Gresik, PGN, Surabaya City Government, Malang Regency Government, and the Directorate General of Customs and Excise.",
+    "Experienced in building new apps with Clean Architecture, modernizing legacy apps (platform and architecture migrations), and running maintenance and production support as the person in charge of the project."
+  ],
+  "careerStart": "2022-01",
+  "whatIDo": [
+    {
+      "icon": "phone_iphone",
+      "title": "Mobile Development (Flutter)",
+      "text": "Building cross-platform mobile apps with Flutter for state-owned enterprises and government agencies, including apps published on Google Play and the App Store."
+    },
+    {
+      "icon": "android",
+      "title": "Native Android (Kotlin and Java)",
+      "text": "Developing and maintaining native Android apps in Kotlin (MVP, XML UI, Retrofit) and Java (Customs and Excise placement)."
+    },
+    {
+      "icon": "account_tree",
+      "title": "Architecture and Maintenance",
+      "text": "Building new apps with Clean Architecture, migrating legacy apps, and running maintenance and production support."
+    }
+  ],
+  "learning": "Machine Learning and Deep Learning (Python, TensorFlow), shown through personal projects and e-books.",
+  "contacts": [
+    {
+      "label": "Email",
+      "icon": "mail",
+      "value": "fahmiabdulaziz44@gmail.com",
+      "url": "mailto:fahmiabdulaziz44@gmail.com"
+    },
+    {
+      "label": "WhatsApp",
+      "icon": "chat",
+      "value": "+62 857-6348-7362",
+      "url": "https://wa.me/6285763487362"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "business_center",
+      "value": "fahmi-abdul-aziz",
+      "url": "https://linkedin.com/in/fahmi-abdul-aziz-9813b0185"
+    },
+    {
+      "label": "GitHub",
+      "icon": "code",
+      "value": "fahmi54321",
+      "url": "https://github.com/fahmi54321"
+    },
+    {
+      "label": "E-book (Lynk)",
+      "icon": "menu_book",
+      "value": "lynk.id/fahmiabdulaziz",
+      "url": "https://lynk.id/fahmiabdulaziz"
+    }
+  ],
+  "cvLinks": [
+    {
+      "label": "CV (Indonesia)",
+      "type": "cv",
+      "url": "https://drive.google.com/file/d/1eDjIxD_CjBjkVr6ccb3ew4jkQyXAsQDJ/view"
+    },
+    {
+      "label": "CV (English)",
+      "type": "cv",
+      "url": "https://drive.google.com/file/d/1xPZD7OqYQ6P3TX9uKPMOLH4F3MUpsHPo/view"
+    }
+  ],
+  "todo": [
+    "The CV links (Drive) come from the final CV; make sure the files are publicly accessible before sharing the site."
+  ]
+}

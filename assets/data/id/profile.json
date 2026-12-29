@@ -7,7 +7,7 @@
     "Android Developer (Kotlin/Java)",
     "Clean Architecture Enthusiast"
   ],
-  "photo": "assets/images/profile/foto.jpg",
+  "photo": "assets/images/profile/image.png",
   "tagline": "Membangun aplikasi mobile untuk BUMN dan instansi pemerintah, dari fitur pertama sampai production support.",
   "about": [
     "Mobile Developer dengan pengalaman profesional hampir 5 tahun dalam mengembangkan dan memelihara aplikasi Flutter dan Android native (Kotlin/Java) untuk BUMN dan instansi pemerintah: Krakatau Steel, Pupuk Indonesia, Petrokimia Gresik, PGN, Pemkot Surabaya, Pemkab Malang, dan Ditjen Bea dan Cukai.",
@@ -77,7 +77,6 @@
     }
   ],
   "todo": [
-    "Tautan CV (Drive) diambil dari CV final; pastikan akses file sudah publik sebelum situs dibagikan.",
-    "Foto memakai seragam Energeek (logo terlihat). Pertimbangkan foto berbaju polos untuk melamar ke perusahaan lain."
+    "Tautan CV (Drive) diambil dari CV final; pastikan akses file sudah publik sebelum situs dibagikan."
   ]
 }

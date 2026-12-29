@@ -18,6 +18,7 @@ import 'package:portfolio_web/widget/skills_board.dart';
 import 'package:portfolio_web/widget/tech_chip.dart';
 import 'package:portfolio_web/widget/todo_note.dart';
 import 'package:provider/provider.dart';
+import 'package:portfolio_web/provider/locale_provider.dart';
 
 class ResumePage extends StatelessWidget {
   const ResumePage({super.key});
@@ -35,7 +36,7 @@ class ResumePage extends StatelessWidget {
     final edu = Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text('Pendidikan', style: TextSource.h3(context)),
+        Text(context.s.education, style: TextSource.h3(context)),
         const SizedBox(height: 16),
         for (final e in exp.education)
           _InfoCard(
@@ -45,7 +46,7 @@ class ResumePage extends StatelessWidget {
             meta: e.period,
           ),
         const SizedBox(height: 28),
-        Text('Bahasa', style: TextSource.h3(context)),
+        Text(context.s.languages, style: TextSource.h3(context)),
         const SizedBox(height: 16),
         for (final l in exp.languages)
           _InfoCard(
@@ -58,16 +59,16 @@ class ResumePage extends StatelessWidget {
     final extra = Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text('Publikasi teknis', style: TextSource.h3(context)),
+        Text(context.s.publications, style: TextSource.h3(context)),
         const SizedBox(height: 16),
         _InfoCard(
           icon: Icons.menu_book_outlined,
-          title: '${data.ebooks.totalParts} bagian e-book',
+          title: context.s.ebookPartsOf(data.ebooks.totalParts),
           subtitle: exp.publication,
           onTap: () => context.go(AppRoute.ebook),
         ),
         const SizedBox(height: 28),
-        Text('Sertifikasi pilihan', style: TextSource.h3(context)),
+        Text(context.s.selectedCerts, style: TextSource.h3(context)),
         const SizedBox(height: 16),
         for (final c in data.certificates.featured)
           _InfoCard(
@@ -77,7 +78,7 @@ class ResumePage extends StatelessWidget {
           ),
         const SizedBox(height: 8),
         AppButton(
-          label: 'Semua sertifikat',
+          label: context.s.allCerts,
           kind: ButtonKind.ghost,
           compact: true,
           trailingArrow: true,
@@ -93,8 +94,8 @@ class ResumePage extends StatelessWidget {
             padding: EdgeInsets.fromLTRB(gutter, 48, gutter, 0),
             child: SectionHeading(
               large: true,
-              label: 'Resume',
-              title: 'Pengalaman kerja',
+              label: context.s.resumeLabel,
+              title: context.s.resumeTitle,
               subtitle: exp.context,
               trailing: Wrap(
                 spacing: 10,
@@ -162,9 +163,9 @@ class ResumePage extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                const SectionHeading(
-                  label: 'Skill',
-                  title: 'Skill dan teknologi',
+                SectionHeading(
+                  label: context.s.skillLabel,
+                  title: context.s.skillTitle,
                 ),
                 const SizedBox(height: 28),
                 SkillsBoard(skills: data.skills),
@@ -177,11 +178,7 @@ class ResumePage extends StatelessWidget {
             child: Column(
               children: [
                 TodoNote(
-                  exp.education.isEmpty
-                      ? const []
-                      : const [
-                          'Tanggal pendidikan (Jan 2018 – Okt 2021) belum dikonfirmasi.',
-                        ],
+                  exp.education.isEmpty ? const [] : [context.s.eduDateTodo],
                 ),
                 TodoNote(data.skills.todo),
               ],
@@ -318,14 +315,14 @@ class _TimelineItem extends StatelessWidget {
                             small: true,
                           ),
                           if (placement)
-                            const TechChip(
-                              'Penempatan',
+                            TechChip(
+                              context.s.placement,
                               style: ChipStyle.outline,
                               small: true,
                             ),
                           if (p.current)
-                            const TechChip(
-                              'Saat ini',
+                            TechChip(
+                              context.s.currentRole,
                               style: ChipStyle.accent,
                               small: true,
                             ),

@@ -9,7 +9,7 @@ import 'package:portfolio_web/resource/text_source.dart';
 import 'package:portfolio_web/widget/phone_frame.dart';
 
 /// Showcase ponsel di hero: screenshot berganti otomatis (crossfade), mengambang pelan,
-/// dan condong mengikuti pointer. Semua gerak dimatikan bila reduce-motion aktif.
+/// Semua gerak dimatikan bila reduce-motion aktif.
 class HeroShowcase extends StatefulWidget {
   const HeroShowcase({super.key, required this.projects, required this.badges});
   final List<Project> projects;
@@ -27,7 +27,6 @@ class _HeroShowcaseState extends State<HeroShowcase>
   );
   Timer? _timer;
   int _i = 0;
-  Offset _tilt = Offset.zero;
 
   @override
   void didChangeDependencies() {
@@ -62,126 +61,97 @@ class _HeroShowcaseState extends State<HeroShowcase>
       builder: (context, c) {
         final phoneW = math.min(c.maxWidth * 0.52, 270.0);
         final phoneH = phoneW * 2.0;
-        return MouseRegion(
-          onHover: reduce
-              ? null
-              : (e) => setState(
-                  () => _tilt = Offset(
-                    (e.localPosition.dx / c.maxWidth - 0.5) * 2,
-                    (e.localPosition.dy / (phoneH + 40) - 0.5) * 2,
+        return SizedBox(
+          height: phoneH + 70,
+          child: AnimatedBuilder(
+            animation: _float,
+            builder: (context, child) {
+              final dy = reduce
+                  ? 0.0
+                  : (Curves.easeInOut.transform(_float.value) - 0.5) * 16;
+              return Transform.translate(offset: Offset(0, dy), child: child);
+            },
+            child: Stack(
+              alignment: Alignment.topCenter,
+              clipBehavior: Clip.none,
+              children: [
+                Positioned(
+                  top: 34,
+                  left: c.maxWidth / 2 - phoneW * 1.02,
+                  width: phoneW * 0.8,
+                  child: Opacity(
+                    opacity: 0.5,
+                    child: Transform.rotate(
+                      angle: -0.12,
+                      child: _shot(
+                        _at(widget.projects.length - 1),
+                        phoneW * 0.8,
+                      ),
+                    ),
                   ),
                 ),
-          onExit: (_) => setState(() => _tilt = Offset.zero),
-          child: SizedBox(
-            height: phoneH + 70,
-            child: TweenAnimationBuilder<Offset>(
-              tween: Tween(begin: Offset.zero, end: _tilt),
-              duration: const Duration(milliseconds: 260),
-              curve: Curves.easeOut,
-              builder: (context, t, child) => Transform(
-                alignment: Alignment.center,
-                transform: Matrix4.identity()
-                  ..setEntry(3, 2, 0.0012)
-                  ..rotateY(t.dx * 0.16)
-                  ..rotateX(-t.dy * 0.10),
-                child: child,
-              ),
-              child: AnimatedBuilder(
-                animation: _float,
-                builder: (context, child) {
-                  final dy = reduce
-                      ? 0.0
-                      : (Curves.easeInOut.transform(_float.value) - 0.5) * 16;
-                  return Transform.translate(
-                    offset: Offset(0, dy),
-                    child: child,
-                  );
-                },
-                child: Stack(
-                  alignment: Alignment.topCenter,
-                  clipBehavior: Clip.none,
-                  children: [
-                    Positioned(
-                      top: 34,
-                      left: c.maxWidth / 2 - phoneW * 1.02,
-                      width: phoneW * 0.8,
-                      child: Opacity(
-                        opacity: 0.5,
-                        child: Transform.rotate(
-                          angle: -0.12,
-                          child: _shot(
-                            _at(widget.projects.length - 1),
-                            phoneW * 0.8,
-                          ),
-                        ),
-                      ),
+                Positioned(
+                  top: 34,
+                  right: c.maxWidth / 2 - phoneW * 1.02,
+                  width: phoneW * 0.8,
+                  child: Opacity(
+                    opacity: 0.5,
+                    child: Transform.rotate(
+                      angle: 0.12,
+                      child: _shot(_at(1), phoneW * 0.8),
                     ),
-                    Positioned(
-                      top: 34,
-                      right: c.maxWidth / 2 - phoneW * 1.02,
-                      width: phoneW * 0.8,
-                      child: Opacity(
-                        opacity: 0.5,
-                        child: Transform.rotate(
-                          angle: 0.12,
-                          child: _shot(_at(1), phoneW * 0.8),
-                        ),
-                      ),
-                    ),
-                    Positioned(
-                      top: 10,
-                      width: phoneW,
-                      child: AnimatedSwitcher(
-                        duration: reduce
-                            ? Duration.zero
-                            : const Duration(milliseconds: 700),
-                        switchInCurve: Curves.easeOutCubic,
-                        transitionBuilder: (child, a) => FadeTransition(
-                          opacity: a,
-                          child: ScaleTransition(
-                            scale: Tween(begin: 0.96, end: 1.0).animate(a),
-                            child: child,
-                          ),
-                        ),
-                        child: KeyedSubtree(
-                          key: ValueKey(_at(0).id),
-                          child: _shot(_at(0), phoneW),
-                        ),
-                      ),
-                    ),
-                    Positioned(
-                      bottom: 0,
-                      child: AnimatedSwitcher(
-                        duration: reduce
-                            ? Duration.zero
-                            : const Duration(milliseconds: 500),
-                        child: Container(
-                          key: ValueKey(_at(0).id),
-                          padding: const EdgeInsets.symmetric(
-                            horizontal: 16,
-                            vertical: 8,
-                          ),
-                          decoration: BoxDecoration(
-                            color: ColorSource.surfaceHigh.withValues(
-                              alpha: 0.9,
-                            ),
-                            borderRadius: BorderRadius.circular(99),
-                            border: Border.all(color: ColorSource.borderStrong),
-                          ),
-                          child: Text(
-                            '${_at(0).name}  ·  ${_at(0).client}',
-                            style: TextSource.caption(
-                              color: ColorSource.textPrimary,
-                            ),
-                          ),
-                        ),
-                      ),
-                    ),
-                    for (var k = 0; k < widget.badges.length && k < 3; k++)
-                      _badge(c, k, phoneW, reduce),
-                  ],
+                  ),
                 ),
-              ),
+                Positioned(
+                  top: 10,
+                  width: phoneW,
+                  child: AnimatedSwitcher(
+                    duration: reduce
+                        ? Duration.zero
+                        : const Duration(milliseconds: 700),
+                    switchInCurve: Curves.easeOutCubic,
+                    transitionBuilder: (child, a) => FadeTransition(
+                      opacity: a,
+                      child: ScaleTransition(
+                        scale: Tween(begin: 0.96, end: 1.0).animate(a),
+                        child: child,
+                      ),
+                    ),
+                    child: KeyedSubtree(
+                      key: ValueKey(_at(0).id),
+                      child: _shot(_at(0), phoneW),
+                    ),
+                  ),
+                ),
+                Positioned(
+                  bottom: 0,
+                  child: AnimatedSwitcher(
+                    duration: reduce
+                        ? Duration.zero
+                        : const Duration(milliseconds: 500),
+                    child: Container(
+                      key: ValueKey(_at(0).id),
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 16,
+                        vertical: 8,
+                      ),
+                      decoration: BoxDecoration(
+                        color: ColorSource.surfaceHigh.withValues(alpha: 0.9),
+                        borderRadius: BorderRadius.circular(99),
+                        border: Border.all(color: ColorSource.borderStrong),
+                      ),
+                      child: Text(
+                        '${_at(0).name}  ·  ${_at(0).client}',
+                        style: TextSource.caption(
+                          color: ColorSource.textPrimary,
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+                for (var k = 0; k < widget.badges.length && k < 3; k++)
+                  _badge(c, k, phoneW, reduce),
+              ],
             ),
           ),
         );

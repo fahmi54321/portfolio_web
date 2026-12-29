@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:portfolio_web/resource/color_source.dart';
 import 'package:portfolio_web/resource/strings.dart';
 import 'package:portfolio_web/resource/text_source.dart';
+import 'package:portfolio_web/provider/locale_provider.dart';
 
 /// Catatan konfirmasi dari field `todo` pada JSON. Hanya tampil bila dijalankan dengan
 /// --dart-define=SHOW_TODO=true, sehingga tidak bocor ke pengunjung.
@@ -24,7 +25,7 @@ class TodoNote extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(
-            'TODO / KONFIRMASI',
+            context.s.todoTitle,
             style: TextSource.label(color: ColorSource.warning),
           ),
           const SizedBox(height: 6),

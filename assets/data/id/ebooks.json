@@ -14,25 +14,25 @@
           "label": "Bagian 1",
           "description": "Unit Testing dari nol, dengan pendekatan konseptual dan contoh nyata.",
           "cover": "assets/images/ebooks/ut1.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/4powr1xpww8e"
+          "url": "https://lynk.id/fahmiabdulaziz/4powr1xpww8e"
         },
         {
           "label": "Bagian 2",
           "description": "Masalah nyata yang membuat test sulit dibuat, rapuh, dan tidak bisa dipercaya (Test Doubles).",
           "cover": "assets/images/ebooks/ut2.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/jog814zvn05o"
+          "url": "https://lynk.id/fahmiabdulaziz/jog814zvn05o"
         },
         {
           "label": "Bagian 3",
           "description": "Pengujian berbasis interaksi dengan Mockito.",
           "cover": "assets/images/ebooks/ut3.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/0w0jxvme7npk"
+          "url": "https://lynk.id/fahmiabdulaziz/0w0jxvme7npk"
         },
         {
           "label": "Bagian 4",
           "description": "Test Driven Development (TDD) secara mendalam dan praktis.",
           "cover": "assets/images/ebooks/ut4.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/dgjvpkq3p8og"
+          "url": "https://lynk.id/fahmiabdulaziz/dgjvpkq3p8og"
         }
       ],
       "todo": []
@@ -46,37 +46,37 @@
           "label": "Bagian 1",
           "description": "Teknik fundamental DI, kesalahan desain umum, dan DI sebagai pola arsitektur (DIAP).",
           "cover": "assets/images/ebooks/di1.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/6ljrk7yo9mde"
+          "url": "https://lynk.id/fahmiabdulaziz/6ljrk7yo9mde"
         },
         {
           "label": "Bagian 2",
           "description": "Refactoring aplikasi bertahap dari struktur konvensional menuju arsitektur ber-DI.",
           "cover": "assets/images/ebooks/di2.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/yjqzyd7y2pv2"
+          "url": "https://lynk.id/fahmiabdulaziz/yjqzyd7y2pv2"
         },
         {
           "label": "Bagian 3",
           "description": "Pure Dependency Injection: bebas dari ketergantungan framework.",
           "cover": "assets/images/ebooks/di3.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/n28ln3qgrq95"
+          "url": "https://lynk.id/fahmiabdulaziz/n28ln3qgrq95"
         },
         {
           "label": "Bagian 4",
           "description": "Dagger 2: cara kerja internal, hubungan antar komponen, dan struktur arsitektur.",
           "cover": "assets/images/ebooks/di4.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/vy40qn47n56e"
+          "url": "https://lynk.id/fahmiabdulaziz/vy40qn47n56e"
         },
         {
           "label": "Bagian 5",
           "description": "Integrasi ViewModel dalam arsitektur berbasis DI dengan Dagger 2.",
           "cover": "assets/images/ebooks/di5.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/62o0kqd2v5xz"
+          "url": "https://lynk.id/fahmiabdulaziz/62o0kqd2v5xz"
         },
         {
           "label": "Bagian 6",
           "description": "Hilt: asumsi dasar, refactor dari Dagger, @InstallIn dan scopes, Hilt + ViewModel + SavedStateHandle.",
           "cover": "assets/images/ebooks/di6.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/39o21x5p5k2z"
+          "url": "https://lynk.id/fahmiabdulaziz/39o21x5p5k2z"
         }
       ],
       "todo": []
@@ -90,18 +90,16 @@
           "label": "Bagian 1",
           "description": "Dari konsep dasar hingga implementasi dengan BLoC, Cubit, Use Case, Repository, dan DI.",
           "cover": "assets/images/ebooks/fca1.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/m7n5k0ekwmq2"
+          "url": "https://lynk.id/fahmiabdulaziz/ggo8k6ozoq5q"
         },
         {
           "label": "Bagian 2",
           "description": "To-Do App dengan Clean Architecture, GoRouter, Adaptive Layout, Cubit, form, validasi, dan local database (Memory dan Hive).",
           "cover": "assets/images/ebooks/fca2.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/m7n5k0ekwmq2"
+          "url": "https://lynk.id/fahmiabdulaziz/m7n5k0ekwmq2"
         }
       ],
-      "todo": [
-        "Bagian 1 dan 2 memakai tautan yang sama (m7n5k0ekwmq2) di PDF lama; salah satunya kemungkinan keliru. Cek di lynk.id."
-      ]
+      "todo": []
     },
     {
       "id": "jetpack-compose",
@@ -112,37 +110,37 @@
           "label": "Bagian 1",
           "description": "Compose secara konseptual: alasan kelahirannya dan perubahan dari imperative ke declarative.",
           "cover": "assets/images/ebooks/jc1.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/v3n8w01d5v80"
+          "url": "https://lynk.id/fahmiabdulaziz/v3n8w01d5v80"
         },
         {
           "label": "Bagian 2",
           "description": "Mental model cara Compose disusun, dirender, dan dimodifikasi.",
           "cover": "assets/images/ebooks/jc2.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/5mo1grqnkrkg"
+          "url": "https://lynk.id/fahmiabdulaziz/5mo1grqnkrkg"
         },
         {
           "label": "Bagian 3",
           "description": "Fondasi layout: Surface, wrapContentSize(), Row, Column, dan Box.",
           "cover": "assets/images/ebooks/jc3.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/key2x63rrjno"
+          "url": "https://lynk.id/fahmiabdulaziz/key2x63rrjno"
         },
         {
           "label": "Bagian 4",
           "description": "State di Jetpack Compose dari nol hingga terhubung ke ViewModel.",
           "cover": "assets/images/ebooks/jc4.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/ozr8j7vw055l"
+          "url": "https://lynk.id/fahmiabdulaziz/ozr8j7vw055l"
         },
         {
           "label": "Bagian 5",
           "description": "Theme Jetpack Compose, dari konsep hingga design system.",
           "cover": "assets/images/ebooks/jc5.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/1vg1wr7mz08e"
+          "url": "https://lynk.id/fahmiabdulaziz/1vg1wr7mz08e"
         },
         {
           "label": "Bagian 6",
           "description": "LazyColumn untuk long list di Jetpack Compose.",
           "cover": "assets/images/ebooks/jc6.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/z5vr9jmxzv1g"
+          "url": "https://lynk.id/fahmiabdulaziz/z5vr9jmxzv1g"
         }
       ],
       "todo": []
@@ -156,25 +154,25 @@
           "label": "Bagian 1",
           "description": "Alur kerja Machine Learning untuk membangun model prediksi yang valid dan dapat dievaluasi.",
           "cover": "assets/images/ebooks/ml1.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/5w4n36nzklk4"
+          "url": "https://lynk.id/fahmiabdulaziz/5w4n36nzklk4"
         },
         {
           "label": "Bagian 2",
           "description": "Data preprocessing dan fondasi Machine Learning.",
           "cover": "assets/images/ebooks/ml2.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/l5yzr99615mk"
+          "url": "https://lynk.id/fahmiabdulaziz/l5yzr99615mk"
         },
         {
           "label": "Bagian 3",
           "description": "Simple Linear Regression: dari pemahaman matematis, Scikit-Learn, hingga API Flask dan integrasi Flutter.",
           "cover": "assets/images/ebooks/ml3.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/yl1rwy8dg98v"
+          "url": "https://lynk.id/fahmiabdulaziz/yl1rwy8dg98v"
         },
         {
           "label": "Bagian 4",
           "description": "Multiple Linear Regression dengan studi kasus prediksi kesuksesan startup.",
           "cover": "assets/images/ebooks/ml4.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/71g3zxg6dvyp"
+          "url": "https://lynk.id/fahmiabdulaziz/71g3zxg6dvyp"
         }
       ],
       "todo": []
@@ -188,32 +186,29 @@
           "label": "Bagian 1",
           "description": "Konsep tensor dan neural network, operasi tensor, serta studi kasus Deep Learning.",
           "cover": "assets/images/ebooks/tf1.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/w4qz410k5lvo"
+          "url": "https://lynk.id/fahmiabdulaziz/w4qz410k5lvo"
         },
         {
           "label": "Bagian 2",
           "description": "Regresi dengan TensorFlow (studi kasus biaya medis), REST API Flask, dan integrasi ke Flutter dengan Clean Architecture.",
           "cover": "assets/images/ebooks/tf2.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/0v24v537yw9n"
+          "url": "https://lynk.id/fahmiabdulaziz/0v24v537yw9n"
         },
         {
           "label": "Bagian 3",
           "description": "Sistem klasifikasi berbasis Neural Network end-to-end hingga integrasi ke aplikasi mobile dengan Clean Architecture.",
           "cover": "assets/images/ebooks/tf3.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/mj1wkpp83w4m"
+          "url": "https://lynk.id/fahmiabdulaziz/mj1wkpp83w4m"
         },
         {
           "label": "Bagian 4",
           "description": "Sistem Computer Vision berbasis CNN dengan TensorFlow.",
           "cover": "assets/images/ebooks/tf4.jpg",
-          "url": "http://lynk.id/fahmiabdulaziz/ekrk1jq48148"
+          "url": "https://lynk.id/fahmiabdulaziz/ekrk1jq48148"
         }
       ],
       "todo": []
     }
   ],
-  "todo": [
-    "Tautan lynk.id memakai http:// seperti di PDF lama; pastikan berfungsi.",
-    "Jumlah 26 bagian belum dicocokkan dengan halaman lynk.id."
-  ]
+  "todo": []
 }

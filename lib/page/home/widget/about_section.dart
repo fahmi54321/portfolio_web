@@ -12,6 +12,7 @@ import 'package:portfolio_web/widget/page_container.dart';
 import 'package:portfolio_web/widget/pressable.dart';
 import 'package:portfolio_web/widget/reveal.dart';
 import 'package:portfolio_web/widget/section_heading.dart';
+import 'package:portfolio_web/provider/locale_provider.dart';
 
 class AboutSection extends StatelessWidget {
   const AboutSection({super.key, required this.data});
@@ -27,9 +28,9 @@ class AboutSection extends StatelessWidget {
     final text = Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const SectionHeading(
-          label: 'Tentang saya',
-          title: 'Dari fitur pertama sampai production support',
+        SectionHeading(
+          label: context.s.aboutLabel,
+          title: context.s.aboutTitle,
         ),
         const SizedBox(height: 24),
         for (var i = 0; i < p.about.length; i++)
@@ -97,9 +98,9 @@ class AboutSection extends StatelessWidget {
                   ],
                 ),
           SizedBox(height: Responsive.sectionGap(context) * 0.7),
-          const SectionHeading(
-            label: 'Yang saya lakukan',
-            title: 'Tiga fokus kerja saya',
+          SectionHeading(
+            label: context.s.whatLabel,
+            title: context.s.whatTitle,
           ),
           const SizedBox(height: 32),
           LayoutBuilder(
@@ -165,7 +166,7 @@ class _PhotoCard extends StatelessWidget {
               child: AspectRatio(
                 aspectRatio: 0.78,
                 child: Semantics(
-                  label: 'Foto $name',
+                  label: context.s.photoOf(name),
                   image: true,
                   child: AppImage(
                     path,
@@ -304,7 +305,7 @@ class _LearningNote extends StatelessWidget {
             TextSpan(
               children: [
                 TextSpan(
-                  text: 'Sedang dipelajari: ',
+                  text: context.s.learningNow,
                   style: TextSource.small(context).copyWith(
                     color: ColorSource.sky,
                     fontWeight: FontWeight.w600,

@@ -7,6 +7,7 @@ import 'package:portfolio_web/util/icon_map.dart';
 import 'package:portfolio_web/util/launcher.dart';
 import 'package:portfolio_web/widget/app_button.dart';
 import 'package:portfolio_web/widget/reveal.dart';
+import 'package:portfolio_web/provider/locale_provider.dart';
 
 /// Kartu fakta proyek: klien, periode, peran, stack, dan tautan store.
 class ProjectInfoCard extends StatelessWidget {
@@ -15,17 +16,18 @@ class ProjectInfoCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final s = context.s;
     final rows = <(String, String)>[
-      ('Klien', project.client),
-      if (project.period.isNotEmpty) ('Periode', project.period),
-      if (project.role.isNotEmpty) ('Peran', project.role),
-      ('Platform', project.platform),
-      if (project.language != null) ('Bahasa', project.language!),
-      if (project.flutter != null) ('Versi Flutter', project.flutter!),
-      if (project.state != null) ('State management', project.state!),
+      (s.infoClient, project.client),
+      if (project.period.isNotEmpty) (s.infoPeriod, project.period),
+      if (project.role.isNotEmpty) (s.infoRole, project.role),
+      (s.infoPlatform, project.platform),
+      if (project.language != null) (s.infoLanguage, project.language!),
+      if (project.flutter != null) (s.infoFlutter, project.flutter!),
+      if (project.state != null) (s.infoState, project.state!),
       if (project.architecture != null && project.architecture!.isNotEmpty)
-        ('Arsitektur', project.architecture!),
-      if (project.model != null) ('Model', project.model!),
+        (s.infoArchitecture, project.architecture!),
+      if (project.model != null) (s.infoModel, project.model!),
     ];
     return Reveal(
       delay: const Duration(milliseconds: 100),
@@ -40,7 +42,7 @@ class ProjectInfoCard extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text('INFORMASI PROYEK', style: TextSource.label()),
+            Text(s.infoTitle, style: TextSource.label()),
             const SizedBox(height: 16),
             for (var i = 0; i < rows.length; i++) ...[
               if (i > 0) const Divider(height: 22, color: ColorSource.border),

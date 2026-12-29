@@ -7,6 +7,7 @@ import 'package:portfolio_web/widget/lightbox.dart';
 import 'package:portfolio_web/widget/phone_frame.dart';
 import 'package:portfolio_web/widget/pressable.dart';
 import 'package:portfolio_web/widget/reveal.dart';
+import 'package:portfolio_web/provider/locale_provider.dart';
 
 /// Galeri screenshot horizontal. Klik membuka Lightbox. Bila belum ada gambar,
 /// tampil placeholder bernama proyek (jumlahnya mengikuti field `placeholders`).
@@ -104,7 +105,7 @@ class _Zoomable extends StatelessWidget {
   Widget build(BuildContext context) => Pressable(
     onTap: onTap,
     borderRadius: 26,
-    semanticLabel: 'Perbesar screenshot',
+    semanticLabel: context.s.zoomScreenshot,
     cursor: SystemMouseCursors.zoomIn,
     builder: (c, hover, _) => AnimatedScale(
       duration: Motion.base,

@@ -27,13 +27,20 @@ lib/
   widget/                    komponen reusable: reveal, pressable, app_button, phone_frame, lightbox, ...
   page/                      shell/ (nav, footer, page_scaffold), home/, resume/, portfolio/, project_detail/, ebook/, certificate/
 assets/
-  data/*.json                SEMUA konten (edit di sini)
+  data/id/*.json, data/en/*.json   SEMUA konten, satu folder per bahasa (edit di sini)
   images/projects/<id>/N.jpg screenshot proyek
   images/ebooks/, certificates/, profile/
 ```
 Pola mengikuti project referensi (`resource/`, `model/`, `provider/`, `widget/`, `page/<fitur>/`), disederhanakan: tanpa get_it/dio/freezed karena data statis.
 
-## Mengubah konten (semua di `assets/data/`)
+## Dua bahasa (Indonesia dan Inggris)
+- Konten ada di dua folder dengan nama file dan struktur yang **sama**: `assets/data/id/` dan `assets/data/en/`. Teks antarmuka (menu, label, tombol) ada di `lib/resource/strings.dart` (`AppStrings.id` dan `AppStrings.en`).
+- Bahasa awal mengikuti bahasa browser (selain `en`, dipakai Indonesia). Pilihan lewat tombol ID | EN di navigasi disimpan di localStorage browser.
+- Saat mengubah konten, ubah **kedua** folder. Field non-teks (`id`, `tier`, `platform`, `roleType`, `images`, `links`, `url`, versi) harus identik; `flutter test` memeriksanya.
+- Label kontak di `profile.json` (`Email`, `WhatsApp`, `LinkedIn`) dipakai sebagai kunci pencarian: jangan diterjemahkan.
+- Bahasa baru: tambah nilai di `AppLang`, folder `assets/data/<kode>/` (daftarkan di `pubspec.yaml`), dan instance `AppStrings` baru.
+
+## Mengubah konten (semua di `assets/data/<bahasa>/`)
 | Ingin mengubah | File | Catatan |
 |---|---|---|
 | Nama, tagline, tentang, kontak, tautan CV, foto | `profile.json` | `contacts[].url` untuk mailto/WhatsApp/LinkedIn/GitHub |

@@ -10,6 +10,7 @@ import 'package:portfolio_web/widget/app_image.dart';
 import 'package:portfolio_web/widget/lightbox.dart';
 import 'package:portfolio_web/widget/pressable.dart';
 import 'package:portfolio_web/widget/tech_chip.dart';
+import 'package:portfolio_web/provider/locale_provider.dart';
 
 /// Satu seri e-book: tumpukan sampul yang melebar saat hover, deskripsi, dan daftar bagian yang bisa dibuka.
 class SeriesCard extends StatefulWidget {
@@ -40,12 +41,12 @@ class _SeriesCardState extends State<SeriesCard> {
         Row(
           children: [
             Text(
-              'SERI ${(widget.index + 1).toString().padLeft(2, '0')}',
+              '${context.s.seriesWord} ${(widget.index + 1).toString().padLeft(2, '0')}',
               style: TextSource.label(),
             ),
             const SizedBox(width: 10),
             TechChip(
-              '${s.parts.length} bagian',
+              context.s.partsCount(s.parts.length),
               style: ChipStyle.outline,
               small: true,
             ),
@@ -63,8 +64,8 @@ class _SeriesCardState extends State<SeriesCard> {
         const SizedBox(height: 20),
         AppButton(
           label: _open
-              ? 'Sembunyikan bagian'
-              : 'Lihat ${s.parts.length} bagian',
+              ? context.s.hideParts
+              : context.s.showParts(s.parts.length),
           kind: ButtonKind.secondary,
           compact: true,
           icon: _open ? Icons.expand_less_rounded : Icons.expand_more_rounded,

@@ -5,6 +5,7 @@ import 'package:portfolio_web/resource/motion.dart';
 import 'package:portfolio_web/resource/text_source.dart';
 import 'package:portfolio_web/widget/app_image.dart';
 import 'package:portfolio_web/widget/phone_frame.dart';
+import 'package:portfolio_web/provider/locale_provider.dart';
 
 /// Cover kartu proyek: screenshot dalam bingkai di atas latar gradien.
 /// [hover] memicu zoom/geser halus. Proyek tanpa gambar memakai placeholder bernama.
@@ -154,7 +155,7 @@ class ProjectCover extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 12),
-          Text('Screenshot belum tersedia', style: TextSource.caption()),
+          Text(context.s.screenshotMissing, style: TextSource.caption()),
         ],
       ),
     );

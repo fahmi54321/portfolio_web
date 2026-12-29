@@ -13,6 +13,7 @@ import 'package:portfolio_web/widget/page_container.dart';
 import 'package:portfolio_web/widget/reveal.dart';
 import 'package:portfolio_web/widget/section_heading.dart';
 import 'package:portfolio_web/widget/skills_board.dart';
+import 'package:portfolio_web/provider/locale_provider.dart';
 
 class FeaturedTeaser extends StatelessWidget {
   const FeaturedTeaser({super.key, required this.data});
@@ -36,12 +37,11 @@ class FeaturedTeaser extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           SectionHeading(
-            label: 'Portofolio',
-            title: 'Proyek unggulan',
-            subtitle:
-                'Sebagian proyek yang paling menggambarkan pekerjaan saya. Klik kartu untuk melihat peran dan kontribusinya.',
+            label: context.s.portfolioLabel,
+            title: context.s.featuredTitle,
+            subtitle: context.s.featuredSubtitle,
             trailing: AppButton(
-              label: 'Lihat semua proyek',
+              label: context.s.viewAllProjects,
               kind: ButtonKind.secondary,
               trailingArrow: true,
               onTap: () => context.go(AppRoute.portfolio),
@@ -90,11 +90,10 @@ class SkillsSection extends StatelessWidget {
     child: Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const SectionHeading(
-          label: 'Teknologi',
-          title: 'Yang saya gunakan, sesuai tingkat penguasaan',
-          subtitle:
-              'Dibedakan agar jujur: yang dipakai sehari-hari di pekerjaan, yang pernah dipakai di proyek tertentu, dan yang masih dasar.',
+        SectionHeading(
+          label: context.s.techLabel,
+          title: context.s.techTitle,
+          subtitle: context.s.techSubtitle,
         ),
         const SizedBox(height: 32),
         SkillsBoard(skills: data.skills),
@@ -144,19 +143,13 @@ class ContactCta extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text('MARI BERKOLABORASI', style: TextSource.label()),
+              Text(context.s.ctaKicker, style: TextSource.label()),
               const SizedBox(height: 14),
-              Text(
-                'Punya aplikasi mobile yang ingin dibangun atau dirawat?',
-                style: TextSource.h1(context),
-              ),
+              Text(context.s.ctaTitle, style: TextSource.h1(context)),
               const SizedBox(height: 14),
               ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 640),
-                child: Text(
-                  'Saya terbuka untuk peluang sebagai Flutter Developer atau Android Developer. Hubungi saya lewat email atau WhatsApp.',
-                  style: TextSource.lead(context),
-                ),
+                child: Text(context.s.ctaBody, style: TextSource.lead(context)),
               ),
               const SizedBox(height: 30),
               Wrap(

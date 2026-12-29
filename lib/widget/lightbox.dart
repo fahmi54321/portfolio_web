@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:portfolio_web/resource/color_source.dart';
 import 'package:portfolio_web/resource/motion.dart';
 import 'package:portfolio_web/resource/text_source.dart';
+import 'package:portfolio_web/provider/locale_provider.dart';
 
 /// Penampil gambar layar penuh: geser, zoom (cubit/scroll), panah keyboard, Esc untuk menutup.
 class Lightbox extends StatefulWidget {
@@ -26,7 +27,7 @@ class Lightbox extends StatefulWidget {
     return showGeneralDialog(
       context: context,
       barrierDismissible: true,
-      barrierLabel: 'Tutup',
+      barrierLabel: context.sRead.close,
       barrierColor: Colors.black.withValues(alpha: 0.88),
       transitionDuration: Motion.d(context, const Duration(milliseconds: 260)),
       pageBuilder: (c, a, s) =>
@@ -133,7 +134,7 @@ class _LightboxState extends State<Lightbox> {
                       ),
                     const SizedBox(width: 12),
                     IconButton.filledTonal(
-                      tooltip: 'Tutup (Esc)',
+                      tooltip: context.s.closeEsc,
                       onPressed: () => Navigator.of(context).maybePop(),
                       icon: const Icon(Icons.close_rounded),
                     ),
@@ -148,7 +149,7 @@ class _LightboxState extends State<Lightbox> {
                   child: Center(
                     child: _Arrow(
                       Icons.chevron_left_rounded,
-                      'Sebelumnya',
+                      context.s.lightboxPrev,
                       () => _go(-1),
                     ),
                   ),
@@ -161,19 +162,19 @@ class _LightboxState extends State<Lightbox> {
                   child: Center(
                     child: _Arrow(
                       Icons.chevron_right_rounded,
-                      'Berikutnya',
+                      context.s.lightboxNext,
                       () => _go(1),
                     ),
                   ),
                 ),
-              const Positioned(
+              Positioned(
                 bottom: 14,
                 left: 0,
                 right: 0,
                 child: Center(
                   child: Text(
-                    'Klik di luar gambar atau tekan Esc untuk menutup',
-                    style: TextStyle(
+                    context.s.lightboxHint,
+                    style: const TextStyle(
                       fontFamily: 'Inter',
                       fontSize: 11.5,
                       color: ColorSource.textMuted,

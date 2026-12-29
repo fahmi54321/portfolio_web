@@ -8,6 +8,7 @@ import 'package:portfolio_web/model/experience.dart';
 import 'package:portfolio_web/model/profile.dart';
 import 'package:portfolio_web/model/project.dart';
 import 'package:portfolio_web/model/skills.dart';
+import 'package:portfolio_web/resource/app_lang.dart';
 import 'package:portfolio_web/resource/asset_source.dart';
 
 /// Membaca JSON dari bundle aset. Tidak ada jaringan, tidak ada backend.
@@ -18,14 +19,15 @@ class PortfolioRepository {
   Future<dynamic> _json(String path) async =>
       jsonDecode(await _bundle.loadString(path));
 
-  Future<PortfolioData> load() async {
+  Future<PortfolioData> load(AppLang lang) async {
+    final l = lang.code;
     final r = await Future.wait([
-      _json(AssetSource.dataProfile),
-      _json(AssetSource.dataExperience),
-      _json(AssetSource.dataSkills),
-      _json(AssetSource.dataProjects),
-      _json(AssetSource.dataEbooks),
-      _json(AssetSource.dataCertificates),
+      _json(AssetSource.dataProfile(l)),
+      _json(AssetSource.dataExperience(l)),
+      _json(AssetSource.dataSkills(l)),
+      _json(AssetSource.dataProjects(l)),
+      _json(AssetSource.dataEbooks(l)),
+      _json(AssetSource.dataCertificates(l)),
     ]);
     return PortfolioData(
       profile: Profile.fromJson(r[0] as Map<String, dynamic>),

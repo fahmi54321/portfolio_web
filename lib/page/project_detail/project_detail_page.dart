@@ -18,6 +18,7 @@ import 'package:portfolio_web/widget/reveal.dart';
 import 'package:portfolio_web/widget/tech_chip.dart';
 import 'package:portfolio_web/widget/todo_note.dart';
 import 'package:provider/provider.dart';
+import 'package:portfolio_web/provider/locale_provider.dart';
 
 class ProjectDetailPage extends StatelessWidget {
   const ProjectDetailPage({super.key, required this.projectId});
@@ -30,7 +31,7 @@ class ProjectDetailPage extends StatelessWidget {
     final data = provider.data;
     final project = data.projectById(projectId);
     if (project == null) {
-      return const NotFoundPage(message: 'Proyek tidak ditemukan.');
+      return NotFoundPage(message: context.s.projectNotFound);
     }
     final list = data.ordered;
     final index = list.indexOf(project);
@@ -43,19 +44,22 @@ class ProjectDetailPage extends StatelessWidget {
       children: [
         if (project.summary.isNotEmpty)
           _Block(
-            title: 'Ringkasan',
+            title: context.s.detailSummary,
             child: Text(project.summary, style: TextSource.lead(context)),
           ),
         if (project.contributions.isNotEmpty)
           _Block(
-            title: 'Kontribusi saya',
+            title: context.s.detailContributions,
             child: _Bullets(project.contributions),
           ),
         if (project.features.isNotEmpty)
-          _Block(title: 'Fitur utama', child: _Bullets(project.features)),
+          _Block(
+            title: context.s.detailFeatures,
+            child: _Bullets(project.features),
+          ),
         if (project.tags.isNotEmpty)
           _Block(
-            title: 'Teknologi',
+            title: context.s.detailTech,
             child: Wrap(
               spacing: 8,
               runSpacing: 8,
@@ -92,9 +96,9 @@ class ProjectDetailPage extends StatelessWidget {
                     children: [
                       TechChip(project.platform, style: ChipStyle.accent),
                       TechChip(switch (project.tier) {
-                        ProjectTier.featured => 'Proyek unggulan',
-                        ProjectTier.other => 'Proyek lain',
-                        ProjectTier.personal => 'Proyek pribadi',
+                        ProjectTier.featured => context.s.tierFeatured,
+                        ProjectTier.other => context.s.tierOther,
+                        ProjectTier.personal => context.s.tierPersonal,
                       }, style: ChipStyle.outline),
                     ],
                   ),
@@ -230,7 +234,7 @@ class _BackLink extends StatelessWidget {
           ),
           const SizedBox(width: 8),
           Text(
-            'Semua proyek',
+            context.s.allProjects,
             style: TextSource.small(c).copyWith(
               color: hover ? ColorSource.accent : ColorSource.textSecondary,
             ),
@@ -330,7 +334,7 @@ class _NavCard extends StatelessWidget {
                   : CrossAxisAlignment.start,
               children: [
                 Text(
-                  forward ? 'BERIKUTNYA' : 'SEBELUMNYA',
+                  forward ? context.s.nextLabel : context.s.previousLabel,
                   style: TextSource.label(color: ColorSource.textMuted),
                 ),
                 const SizedBox(height: 4),

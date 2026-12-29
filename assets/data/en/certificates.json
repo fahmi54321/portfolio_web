@@ -1,7 +1,7 @@
 {
-  "intro": "Sebagai Mobile Developer, saya terus memperbarui kompetensi lewat kursus Flutter, Android/Kotlin, dan Machine Learning.",
+  "intro": "As a Mobile Developer, I keep my skills up to date through courses on Flutter, Android/Kotlin, and Machine Learning.",
   "folder": {
-    "label": "Semua sertifikat (Google Drive)",
+    "label": "All certificates (Google Drive)",
     "url": "https://drive.google.com/file/d/1eDjIxD_CjBjkVr6ccb3ew4jkQyXAsQDJ/view"
   },
   "groups": [
@@ -12,7 +12,7 @@
           "title": "Flutter & Dart – The Complete Guide [2025 Edition]",
           "issuer": "Udemy",
           "group": "Flutter",
-          "image": null,
+          "image": "assets/images/certificates/flutter-dart-the-complete-guide.jpg",
           "url": null,
           "featured": true
         },
@@ -27,7 +27,7 @@
           "title": "Flutter Bloc Essential Course",
           "issuer": "Udemy",
           "group": "Flutter",
-          "image": null,
+          "image": "assets/images/certificates/flutter-bloc-essential-course.jpg",
           "url": null,
           "featured": true
         },
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "name": "Android dan Kotlin",
+      "name": "Android and Kotlin",
       "items": [
         {
           "title": "Mastering Android App Development with Kotlin [XML + Compose]",
@@ -98,7 +98,7 @@
           "title": "Dependency Injection in Android with Dagger 2 and Hilt",
           "issuer": "Udemy",
           "group": "Android",
-          "image": null,
+          "image": "assets/images/certificates/dependency-injection-in-android-with-dagger-2-and-hilt.jpg",
           "url": null,
           "featured": true
         },
@@ -113,7 +113,7 @@
       ]
     },
     {
-      "name": "Machine Learning dan Deep Learning",
+      "name": "Machine Learning and Deep Learning",
       "items": [
         {
           "title": "TensorFlow 2: Deep Learning & Artificial Intelligence [2025]",
@@ -126,7 +126,6 @@
     }
   ],
   "todo": [
-    "Thumbnail tersedia untuk 11 sertifikat. Flutter & Dart Complete Guide, Flutter Bloc Essential, dan Dagger 2 & Hilt tidak punya gambar sendiri (di PDF lama, gambar sertifikat lain terduplikat pada kartu ini). Tambahkan screenshot sertifikat asli.",
-    "Tautan verifikasi per sertifikat belum ada (field 'url')."
+    "Per-certificate verification links are not available yet (the 'url' field)."
   ]
 }

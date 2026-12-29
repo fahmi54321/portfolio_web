@@ -11,6 +11,7 @@ import 'package:portfolio_web/widget/reveal.dart';
 import 'package:portfolio_web/widget/section_heading.dart';
 import 'package:portfolio_web/widget/todo_note.dart';
 import 'package:provider/provider.dart';
+import 'package:portfolio_web/provider/locale_provider.dart';
 
 class EbookPage extends StatelessWidget {
   const EbookPage({super.key});
@@ -28,9 +29,11 @@ class EbookPage extends StatelessWidget {
             padding: EdgeInsets.fromLTRB(gutter, 48, gutter, 0),
             child: SectionHeading(
               large: true,
-              label: 'Ebook',
-              title:
-                  '${ebooks.series.length} seri, ${ebooks.totalParts} bagian',
+              label: context.s.ebookLabel,
+              title: context.s.ebookCount(
+                ebooks.series.length,
+                ebooks.totalParts,
+              ),
               subtitle: ebooks.intro,
               trailing: AppButton(
                 label: ebooks.store.label,

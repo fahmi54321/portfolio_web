@@ -1,0 +1,214 @@
+{
+  "intro": "Throughout my career, I have written e-books on Flutter, Kotlin, Machine Learning, Deep Learning, and other technologies, both as documentation of my own learning and as a reference for others.",
+  "store": {
+    "label": "All e-books on Lynk",
+    "url": "https://lynk.id/fahmiabdulaziz"
+  },
+  "series": [
+    {
+      "id": "unit-testing-tdd",
+      "title": "Android Unit Testing & TDD",
+      "description": "From Unit Testing to Test Driven Development on Android.",
+      "parts": [
+        {
+          "label": "Part 1",
+          "description": "Unit Testing from scratch, with a conceptual approach and real examples.",
+          "cover": "assets/images/ebooks/ut1.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/4powr1xpww8e"
+        },
+        {
+          "label": "Part 2",
+          "description": "Real problems that make tests hard to write, brittle, and untrustworthy (Test Doubles).",
+          "cover": "assets/images/ebooks/ut2.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/jog814zvn05o"
+        },
+        {
+          "label": "Part 3",
+          "description": "Interaction-based testing with Mockito.",
+          "cover": "assets/images/ebooks/ut3.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/0w0jxvme7npk"
+        },
+        {
+          "label": "Part 4",
+          "description": "Test Driven Development (TDD), in depth and in practice.",
+          "cover": "assets/images/ebooks/ut4.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/dgjvpkq3p8og"
+        }
+      ],
+      "todo": []
+    },
+    {
+      "id": "dependency-injection",
+      "title": "Dependency Injection",
+      "description": "From the basic techniques to Dagger 2 and Hilt, including refactoring to a DI architecture.",
+      "parts": [
+        {
+          "label": "Part 1",
+          "description": "Fundamental DI techniques, common design mistakes, and DI as an architectural pattern (DIAP).",
+          "cover": "assets/images/ebooks/di1.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/6ljrk7yo9mde"
+        },
+        {
+          "label": "Part 2",
+          "description": "Step-by-step app refactoring from a conventional structure to a DI architecture.",
+          "cover": "assets/images/ebooks/di2.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/yjqzyd7y2pv2"
+        },
+        {
+          "label": "Part 3",
+          "description": "Pure Dependency Injection: free from framework dependencies.",
+          "cover": "assets/images/ebooks/di3.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/n28ln3qgrq95"
+        },
+        {
+          "label": "Part 4",
+          "description": "Dagger 2: internals, how components relate, and the architecture structure.",
+          "cover": "assets/images/ebooks/di4.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/vy40qn47n56e"
+        },
+        {
+          "label": "Part 5",
+          "description": "Integrating ViewModel into a DI-based architecture with Dagger 2.",
+          "cover": "assets/images/ebooks/di5.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/62o0kqd2v5xz"
+        },
+        {
+          "label": "Part 6",
+          "description": "Hilt: core assumptions, refactoring from Dagger, @InstallIn and scopes, Hilt + ViewModel + SavedStateHandle.",
+          "cover": "assets/images/ebooks/di6.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/39o21x5p5k2z"
+        }
+      ],
+      "todo": []
+    },
+    {
+      "id": "flutter-clean-architecture",
+      "title": "Flutter Clean Architecture",
+      "description": "Clean Architecture in Flutter with an app case study.",
+      "parts": [
+        {
+          "label": "Part 1",
+          "description": "From the basic concepts to implementation with BLoC, Cubit, Use Case, Repository, and DI.",
+          "cover": "assets/images/ebooks/fca1.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/ggo8k6ozoq5q"
+        },
+        {
+          "label": "Part 2",
+          "description": "A To-Do App with Clean Architecture, GoRouter, Adaptive Layout, Cubit, forms, validation, and a local database (Memory and Hive).",
+          "cover": "assets/images/ebooks/fca2.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/m7n5k0ekwmq2"
+        }
+      ],
+      "todo": []
+    },
+    {
+      "id": "jetpack-compose",
+      "title": "Jetpack Compose",
+      "description": "Jetpack Compose from a conceptual and practical point of view.",
+      "parts": [
+        {
+          "label": "Part 1",
+          "description": "Compose conceptually: why it was created and the shift from imperative to declarative.",
+          "cover": "assets/images/ebooks/jc1.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/v3n8w01d5v80"
+        },
+        {
+          "label": "Part 2",
+          "description": "The mental model of how Compose is composed, rendered, and modified.",
+          "cover": "assets/images/ebooks/jc2.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/5mo1grqnkrkg"
+        },
+        {
+          "label": "Part 3",
+          "description": "Layout foundations: Surface, wrapContentSize(), Row, Column, and Box.",
+          "cover": "assets/images/ebooks/jc3.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/key2x63rrjno"
+        },
+        {
+          "label": "Part 4",
+          "description": "State in Jetpack Compose from scratch to connecting it to a ViewModel.",
+          "cover": "assets/images/ebooks/jc4.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/ozr8j7vw055l"
+        },
+        {
+          "label": "Part 5",
+          "description": "Jetpack Compose themes, from the concepts to a design system.",
+          "cover": "assets/images/ebooks/jc5.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/1vg1wr7mz08e"
+        },
+        {
+          "label": "Part 6",
+          "description": "LazyColumn for long lists in Jetpack Compose.",
+          "cover": "assets/images/ebooks/jc6.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/z5vr9jmxzv1g"
+        }
+      ],
+      "todo": []
+    },
+    {
+      "id": "machine-learning",
+      "title": "Machine Learning",
+      "description": "The Machine Learning workflow and regression, with Flutter integration.",
+      "parts": [
+        {
+          "label": "Part 1",
+          "description": "The Machine Learning workflow for building prediction models that are valid and can be evaluated.",
+          "cover": "assets/images/ebooks/ml1.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/5w4n36nzklk4"
+        },
+        {
+          "label": "Part 2",
+          "description": "Data preprocessing and the foundations of Machine Learning.",
+          "cover": "assets/images/ebooks/ml2.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/l5yzr99615mk"
+        },
+        {
+          "label": "Part 3",
+          "description": "Simple Linear Regression: from the math, through Scikit-Learn, to a Flask API and Flutter integration.",
+          "cover": "assets/images/ebooks/ml3.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/yl1rwy8dg98v"
+        },
+        {
+          "label": "Part 4",
+          "description": "Multiple Linear Regression with a startup success prediction case study.",
+          "cover": "assets/images/ebooks/ml4.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/71g3zxg6dvyp"
+        }
+      ],
+      "todo": []
+    },
+    {
+      "id": "tensorflow-flutter",
+      "title": "TensorFlow and Flutter",
+      "description": "Deep Learning with TensorFlow and its integration into Flutter apps.",
+      "parts": [
+        {
+          "label": "Part 1",
+          "description": "Tensor and neural network concepts, tensor operations, and a Deep Learning case study.",
+          "cover": "assets/images/ebooks/tf1.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/w4qz410k5lvo"
+        },
+        {
+          "label": "Part 2",
+          "description": "Regression with TensorFlow (medical cost case study), a Flask REST API, and Flutter integration with Clean Architecture.",
+          "cover": "assets/images/ebooks/tf2.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/0v24v537yw9n"
+        },
+        {
+          "label": "Part 3",
+          "description": "An end-to-end Neural Network classification system through to integration into a mobile app with Clean Architecture.",
+          "cover": "assets/images/ebooks/tf3.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/mj1wkpp83w4m"
+        },
+        {
+          "label": "Part 4",
+          "description": "A CNN-based Computer Vision system with TensorFlow.",
+          "cover": "assets/images/ebooks/tf4.jpg",
+          "url": "https://lynk.id/fahmiabdulaziz/ekrk1jq48148"
+        }
+      ],
+      "todo": []
+    }
+  ],
+  "todo": []
+}

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:portfolio_web/resource/color_source.dart';
 import 'package:portfolio_web/widget/app_image.dart';
+import 'package:portfolio_web/provider/locale_provider.dart';
 
 /// Bingkai perangkat sederhana. Rasio mengikuti screenshot (potret = ponsel, lanskap = tablet/web).
 class PhoneFrame extends StatelessWidget {
@@ -124,7 +125,7 @@ class ShotPlaceholder extends StatelessWidget {
               if (!compact) ...[
                 const SizedBox(height: 8),
                 Text(
-                  'Screenshot belum tersedia',
+                  context.s.screenshotMissing,
                   textAlign: TextAlign.center,
                   style: const TextStyle(
                     fontFamily: 'Inter',

@@ -4,6 +4,7 @@ import 'package:portfolio_web/page/shell/nav_bar.dart';
 import 'package:portfolio_web/resource/color_source.dart';
 import 'package:portfolio_web/resource/motion.dart';
 import 'package:portfolio_web/widget/scroll_scope.dart';
+import 'package:portfolio_web/provider/locale_provider.dart';
 
 /// Dasar semua halaman: CustomScrollView + footer + tombol kembali ke atas.
 /// Posisi scroll dipublikasikan ke [ScrollScope] hanya saat halaman ini aktif.
@@ -71,7 +72,7 @@ class _PageScaffoldState extends State<PageScaffold> {
                 child: IgnorePointer(
                   ignoring: !show,
                   child: Tooltip(
-                    message: 'Kembali ke atas',
+                    message: context.s.backToTop,
                     child: Material(
                       color: ColorSource.surfaceHigh,
                       shape: const CircleBorder(

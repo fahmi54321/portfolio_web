@@ -9,6 +9,7 @@ import 'package:portfolio_web/resource/motion.dart';
 import 'package:portfolio_web/resource/text_source.dart';
 import 'package:portfolio_web/widget/pressable.dart';
 import 'package:portfolio_web/widget/tech_chip.dart';
+import 'package:portfolio_web/provider/locale_provider.dart';
 
 /// Kartu proyek unggulan: cover besar, ringkasan, dan chip teknologi.
 class ProjectCard extends StatelessWidget {
@@ -24,7 +25,7 @@ class ProjectCard extends StatelessWidget {
     return Pressable(
       onTap: () => context.go(AppRoute.project(project.id)),
       borderRadius: 22,
-      semanticLabel: 'Buka detail ${project.name}',
+      semanticLabel: context.s.openDetail(project.name),
       builder: (context, active, pressed) => AnimatedContainer(
         duration: Motion.base,
         curve: Motion.out,
@@ -73,8 +74,8 @@ class ProjectCard extends StatelessWidget {
                         ),
                         const SizedBox(width: 6),
                         if (project.roleType == 'pj')
-                          const TechChip(
-                            'Penanggung jawab',
+                          TechChip(
+                            context.s.roleOwner,
                             style: ChipStyle.outline,
                             small: true,
                           ),
@@ -148,7 +149,7 @@ class ProjectTile extends StatelessWidget {
     return Pressable(
       onTap: () => context.go(AppRoute.project(project.id)),
       borderRadius: RadiusSource.lg,
-      semanticLabel: 'Buka detail ${project.name}',
+      semanticLabel: context.s.openDetail(project.name),
       builder: (context, active, pressed) => AnimatedContainer(
         duration: Motion.base,
         curve: Motion.out,
